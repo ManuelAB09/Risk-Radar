@@ -1,0 +1,238 @@
+{
+  "risk_thresholds": {
+    "high": 75.0,
+    "medium": 50.0,
+    "low": 25.0,
+    "very_low": 10.0
+  },
+  "status_multipliers": {
+    "200": 1.25,
+    "201": 1.25,
+    "101": 1.20,
+    "500": 1.20,
+    "502": 1.15,
+    "503": 1.10,
+    "401": 1.05,
+    "429": 1.05,
+    "400": 0.80,
+    "403": 0.75,
+    "404": 0.75
+  },
+  "suspicious_user_agents": [
+    "curl",
+    "wget",
+    "python-requests",
+    "go-http-client",
+    "java/",
+    "sqlmap",
+    "nikto",
+    "nuclei",
+    "wpscan",
+    "ffuf",
+    "gobuster",
+    "masscan",
+    "nmap",
+    "httpclient",
+    "libwww-perl"
+  ],
+  "classes": {
+    "benign": {
+      "display_name": "Benign Traffic",
+      "short_label": "BENIGN",
+      "base_severity": 0.0,
+      "multiplier": 0.0,
+      "owasp_2025": "None (Legitimate)",
+      "mitre_attack": "None",
+      "color": "#6c757d"
+    },
+    "scanner": {
+      "display_name": "Automated Scanner / Recon",
+      "short_label": "SCANNER",
+      "base_severity": 0.45,
+      "multiplier": 0.90,
+      "owasp_2025": "A02:2025 - Security Misconfiguration",
+      "mitre_attack": "T1595.002 - Active Scanning: Vulnerability Scanning",
+      "color": "#adb5bd"
+    },
+    "security_misconfig": {
+      "display_name": "Security Misconfiguration & Exposure",
+      "short_label": "MISCFG",
+      "base_severity": 0.60,
+      "multiplier": 0.95,
+      "owasp_2025": "A02:2025 - Security Misconfiguration",
+      "mitre_attack": "T1083 - File and Directory Discovery",
+      "color": "#777777"
+    },
+    "idor_enumeration": {
+      "display_name": "IDOR / Object Enumeration",
+      "short_label": "IDOR",
+      "base_severity": 0.65,
+      "multiplier": 1.00,
+      "owasp_2025": "A01:2025 - Broken Access Control",
+      "mitre_attack": "T1087 - Account & Object Discovery",
+      "color": "#f783ac"
+    },
+    "csv_formula_injection": {
+      "display_name": "CSV / Formula Injection",
+      "short_label": "CSVi",
+      "base_severity": 0.65,
+      "multiplier": 1.00,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1204.002 - User Execution: Malicious File",
+      "color": "#ffa94d"
+    },
+    "api_ws_abuse": {
+      "display_name": "API / WebSocket Abuse",
+      "short_label": "API/WS",
+      "base_severity": 0.70,
+      "multiplier": 1.05,
+      "owasp_2025": "A01:2025 - Broken Access Control",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#74c0fc"
+    },
+    "jsonp_injection": {
+      "display_name": "JSONP / Callback Injection",
+      "short_label": "JSONP",
+      "base_severity": 0.70,
+      "multiplier": 1.05,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1059.007 - Command and Scripting Interpreter: JavaScript",
+      "color": "#63e6be"
+    },
+    "credential_stuffing": {
+      "display_name": "Credential Stuffing / Brute Force",
+      "short_label": "AUTH-BF",
+      "base_severity": 0.75,
+      "multiplier": 1.05,
+      "owasp_2025": "A07:2025 - Authentication Failures",
+      "mitre_attack": "T1110 - Brute Force",
+      "color": "#ffd43b"
+    },
+    "path_bypass": {
+      "display_name": "Path Normalization / ACL Bypass",
+      "short_label": "BYPASS",
+      "base_severity": 0.75,
+      "multiplier": 1.10,
+      "owasp_2025": "A01:2025 - Broken Access Control",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#ff922b"
+    },
+    "nosql_search_injection": {
+      "display_name": "NoSQL / Search Query Injection",
+      "short_label": "NoSQLi",
+      "base_severity": 0.75,
+      "multiplier": 1.10,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#b197fc"
+    },
+    "xss_basic": {
+      "display_name": "XSS (Reflected / Basic)",
+      "short_label": "XSS-Basic",
+      "base_severity": 0.55,
+      "multiplier": 0.95,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1059.007 - Command and Scripting Interpreter: JavaScript",
+      "color": "#5cb85c"
+    },
+    "xss_advanced": {
+      "display_name": "XSS (Exfiltration / DOM / C2)",
+      "short_label": "XSS-Adv",
+      "base_severity": 0.85,
+      "multiplier": 1.10,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1059.007 - Command and Scripting Interpreter: JavaScript",
+      "color": "#2b8a3e"
+    },
+    "sql_injection_basic": {
+      "display_name": "SQL Injection (Boolean / Union)",
+      "short_label": "SQLi-Basic",
+      "base_severity": 0.70,
+      "multiplier": 1.05,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#c77dff"
+    },
+    "sql_injection_advanced": {
+      "display_name": "SQL Injection (Data Extraction / Error)",
+      "short_label": "SQLi-Adv",
+      "base_severity": 0.85,
+      "multiplier": 1.15,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#9d4edd"
+    },
+    "sql_injection_timebased": {
+      "display_name": "SQL Injection (Blind / Time-Based)",
+      "short_label": "SQLi-Time",
+      "base_severity": 0.85,
+      "multiplier": 1.15,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#7b2cbf"
+    },
+    "lfi": {
+      "display_name": "Local File Inclusion / Path Traversal",
+      "short_label": "LFI",
+      "base_severity": 0.85,
+      "multiplier": 1.15,
+      "owasp_2025": "A01:2025 - Broken Access Control",
+      "mitre_attack": "T1005 - Data from Local System",
+      "color": "#f0ad4e"
+    },
+    "ssrf": {
+      "display_name": "Server-Side Request Forgery (SSRF)",
+      "short_label": "SSRF",
+      "base_severity": 0.90,
+      "multiplier": 1.20,
+      "owasp_2025": "A01:2025 - Broken Access Control",
+      "mitre_attack": "T1090 - Proxy / Internal Network Pivot",
+      "color": "#5bc0de"
+    },
+    "unrestricted_upload": {
+      "display_name": "Unrestricted File Upload / Malicious File",
+      "short_label": "UPLOAD",
+      "base_severity": 0.90,
+      "multiplier": 1.20,
+      "owasp_2025": "A04:2025 - Insecure Design",
+      "mitre_attack": "T1505.003 - Server Software Component: Web Shell",
+      "color": "#e64980"
+    },
+    "ssti_basic": {
+      "display_name": "SSTI (Template Probe)",
+      "short_label": "SSTI-Basic",
+      "base_severity": 0.70,
+      "multiplier": 1.05,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#5c7cfa"
+    },
+    "ssti_advanced": {
+      "display_name": "SSTI (Code Execution)",
+      "short_label": "SSTI-Adv",
+      "base_severity": 0.95,
+      "multiplier": 1.25,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1059 - Command and Scripting Interpreter",
+      "color": "#4024FF"
+    },
+    "deserialization_supply_chain": {
+      "display_name": "Deserialization / JNDI / Prototype Pollution",
+      "short_label": "DESER/JNDI",
+      "base_severity": 0.95,
+      "multiplier": 1.25,
+      "owasp_2025": "A08:2025 - Software or Data Integrity Failures",
+      "mitre_attack": "T1190 - Exploit Public-Facing Application",
+      "color": "#ae3ec9"
+    },
+    "rce": {
+      "display_name": "Remote Code Execution (RCE)",
+      "short_label": "RCE",
+      "base_severity": 1.00,
+      "multiplier": 1.30,
+      "owasp_2025": "A05:2025 - Injection",
+      "mitre_attack": "T1059 - Command and Scripting Interpreter",
+      "color": "#d9534f"
+    }
+  }
+}
