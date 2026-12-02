@@ -35,6 +35,29 @@
     "httpclient",
     "libwww-perl"
   ],
+  "cloud_hosting_isp_keywords": [
+    "amazon",
+    "aws",
+    "digitalocean",
+    "ovh",
+    "hetzner",
+    "linode",
+    "akamai connected cloud",
+    "vultr",
+    "choopa",
+    "contabo",
+    "oracle cloud",
+    "google cloud",
+    "microsoft azure",
+    "alibaba",
+    "tencent",
+    "leaseweb",
+    "m247",
+    "datacamp",
+    "frantech",
+    "hostinger",
+    "scaleway"
+  ],
   "classes": {
     "benign": {
       "display_name": "Benign Traffic",

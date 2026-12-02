@@ -46,7 +46,7 @@ class LexicalSecurityExtractor(BaseEstimator, TransformerMixin):
         r"(?:^|[?&][^=]+=)[=+\-@](?:cmd|sum|hyper|import|dde)",
         re.IGNORECASE,
     )
-    TEMPLATE_RE = re.compile(r"\{\{|\}\}|\$\{|<%|%>|#\{")
+    TEMPLATE_RE = re.compile(r"\{\{|\$\{|<%|%>|#\{")
     PROTO_JNDI_RE = re.compile(
         r"__proto__|constructor\[prototype\]|jndi:|ro0ab",
         re.IGNORECASE,

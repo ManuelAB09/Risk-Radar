@@ -16,18 +16,23 @@ AWS_WAF_ACTION_STATUS_MAP = {
 }
 
 COLUMN_ALIASES = {
-    "ip": ["ip", "client_ip", "httprequest_clientip", "clientip", "source_ip", "src_ip", "remote_addr"],
-    "uri": ["uri", "httprequest_uri", "request_uri", "url", "path", "cs_uri_stem"],
+    "ip": ["ip", "srcipv4", "client_ip", "httprequest_clientip", "clientip", "source_ip", "src_ip", "remote_addr"],
+    "uri": ["uri", "uri_parsed", "httprequest_uri", "request_uri", "url", "path", "cs_uri_stem"],
     "args": ["args", "query_string", "httprequest_args", "querystring", "cs_uri_query"],
-    "method": ["method", "http_method", "httprequest_httpmethod", "httpmethod", "request_method", "cs_method"],
-    "status": ["status", "status_code", "response_code", "sc_status"],
+    "method": ["method", "httpmethod", "http_method", "httprequest_httpmethod", "request_method", "cs_method"],
+    "status": ["status", "status_code", "response_code", "responsecodesent", "sc_status"],
     "action": ["action", "waf_action", "terminating_action"],
-    "timestamp": ["timestamp", "time", "datetime", "date", "event_time", "ts"],
+    "timestamp": ["timestamp", "eventtime", "time", "datetime", "date", "event_time", "ts"],
     "user_agent": ["user_agent", "useragent", "ua", "cs_user_agent"],
     "headers": ["headers", "httprequest_headers", "request_headers"],
     "body": ["body", "request_body", "payload"],
     "x_forwarded_for": ["x_forwarded_for", "xff", "forwarded_for"],
-    "waf_rule": ["rule_id", "terminating_rule_id", "terminatingruleid", "rule", "matched_rule"],
+    "waf_rule": ["rule_id", "terminatingruleid", "terminating_rule_id", "rule", "matched_rule"],
+    "srcisp": ["srcisp", "src_isp", "isp"],
+    "srccountry": ["srccountry", "srccountrycode", "country", "src_country"],
+    "ja3fingerprint": ["ja3fingerprint", "ja3"],
+    "ja4fingerprint": ["ja4fingerprint", "ja4"],
+    "requestbodysize": ["requestbodysize", "request_body_size", "body_size"],
 }
 
 
@@ -122,42 +127,45 @@ def load_requests(requests_path):
     if not path.exists():
         raise FileNotFoundError(f"Requests file not found: {path}")
 
-    with path.open("r", encoding="utf-8", newline="") as f:
-        lines = [line for line in f if line.strip()]
+    with path.open("r", encoding="utf-8-sig", newline="") as f:
+        reader = csv.reader(f)
+        raw_header = None
+        for row in reader:
+            if row and any(cell.strip() for cell in row):
+                raw_header = row
+                break
 
-    if not lines:
-        raise ValueError("Requests log file is empty.")
+        if raw_header is None:
+            raise ValueError("Requests log file is empty.")
 
-    raw_header = next(csv.reader([lines[0]]))
-    norm_header = [normalize_header_key(h) for h in raw_header]
+        norm_header = [normalize_header_key(h) for h in raw_header]
+        uri_col_idx = next((i for i, c in enumerate(norm_header) if c in COLUMN_ALIASES["uri"]), None)
+        args_col_idx = next((i for i, c in enumerate(norm_header) if c in COLUMN_ALIASES["args"]), None)
 
-    uri_col_idx = next((i for i, c in enumerate(norm_header) if c in COLUMN_ALIASES["uri"]), None)
-    args_col_idx = next((i for i, c in enumerate(norm_header) if c in COLUMN_ALIASES["args"]), None)
+        if uri_col_idx is None:
+            raise ValueError("Input CSV must contain a URI column ('uri', 'URI', or 'httpRequest.uri').")
 
-    if uri_col_idx is None:
-        raise ValueError("Input CSV must contain a URI column ('uri', 'URI', or 'httpRequest.uri').")
+        flex_col_idx = args_col_idx if args_col_idx is not None else uri_col_idx
+        expected_cols = len(norm_header)
+        records = []
 
-    flex_col_idx = args_col_idx if args_col_idx is not None else uri_col_idx
-    expected_cols = len(norm_header)
-    records = []
+        for row in reader:
+            if not row or all(not cell.strip() for cell in row):
+                continue
 
-    for row in csv.reader(lines[1:]):
-        if not row or all(not cell.strip() for cell in row):
-            continue
+            if len(row) == expected_cols:
+                parsed = row
+            elif len(row) > expected_cols:
+                trailing_count = expected_cols - flex_col_idx - 1
+                prefix = row[:flex_col_idx]
+                suffix = row[len(row) - trailing_count:] if trailing_count > 0 else []
+                middle_end = len(row) - trailing_count if trailing_count > 0 else len(row)
+                reconstructed = ",".join(row[flex_col_idx:middle_end])
+                parsed = prefix + [reconstructed] + suffix
+            else:
+                continue
 
-        if len(row) == expected_cols:
-            parsed = row
-        elif len(row) > expected_cols:
-            trailing_count = expected_cols - flex_col_idx - 1
-            prefix = row[:flex_col_idx]
-            suffix = row[len(row) - trailing_count:] if trailing_count > 0 else []
-            middle_end = len(row) - trailing_count if trailing_count > 0 else len(row)
-            reconstructed = ",".join(row[flex_col_idx:middle_end])
-            parsed = prefix + [reconstructed] + suffix
-        else:
-            continue
-
-        records.append(dict(zip(norm_header, [c.strip() for c in parsed])))
+            records.append(dict(zip(norm_header, [c.strip() for c in parsed])))
 
     if not records:
         raise ValueError("No valid request rows found in input CSV.")
@@ -170,7 +178,7 @@ def load_requests(requests_path):
         canonical[target_field] = raw_df[matched_col] if matched_col else ""
 
     if not canonical["ip"].replace("", pd.NA).dropna().any():
-        raise ValueError("Input CSV must contain a client IP column ('ip', 'Client IP', or 'httpRequest.clientIp').")
+        raise ValueError("Input CSV must contain a client IP column ('ip', 'srcipv4', 'Client IP', or 'httpRequest.clientIp').")
 
     if canonical["args"].astype(str).str.strip().any():
         combined_uris = []
@@ -213,6 +221,11 @@ def load_requests(requests_path):
     canonical["x_forwarded_for"] = canonical["x_forwarded_for"].fillna("")
     canonical["waf_action"] = canonical["action"].fillna("")
     canonical["waf_rule"] = canonical["waf_rule"].fillna("")
+    canonical["srcisp"] = canonical["srcisp"].fillna("")
+    canonical["srccountry"] = canonical["srccountry"].fillna("")
+    canonical["ja3fingerprint"] = canonical["ja3fingerprint"].fillna("")
+    canonical["ja4fingerprint"] = canonical["ja4fingerprint"].fillna("")
+    canonical["requestbodysize"] = canonical["requestbodysize"].fillna("")
 
     keep_cols = [
         "timestamp",
@@ -225,5 +238,10 @@ def load_requests(requests_path):
         "x_forwarded_for",
         "waf_action",
         "waf_rule",
+        "srcisp",
+        "srccountry",
+        "ja3fingerprint",
+        "ja4fingerprint",
+        "requestbodysize",
     ]
     return canonical[keep_cols]
