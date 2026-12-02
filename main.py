@@ -20,6 +20,7 @@ def parse_args():
     parser.add_argument("--evaluate", action="store_true", help="Run stratified cross-validation metrics")
     parser.add_argument("--train-only", action="store_true", help="Train and persist the model without scoring logs")
     parser.add_argument("--force-retrain", action="store_true", help="Force retraining even if corpus hash matches")
+    parser.add_argument("--tune", action="store_true", help="Run GridSearchCV hyperparameter tuning before saving")
     return parser.parse_args()
 
 
@@ -30,12 +31,8 @@ def main():
 
     print(f"[+] Loaded taxonomy ({len(taxonomy['classes'])} classes) and corpus ({len(corpus_df)} payloads).")
 
-    if args.evaluate:
-        metrics = evaluate_model(corpus_df)
-        print(f"\n=== Stratified {metrics['n_splits']}-Fold Cross-Validation ===")
-        print(f"Macro F1    : {metrics['macro_f1']:.4f}")
-        print(f"Weighted F1 : {metrics['weighted_f1']:.4f}\n")
-        print(metrics["report"])
+    if args.tune:
+        print("[*] Running GridSearchCV hyperparameter tuning (4-fold Macro F1)...")
 
     artifact, retrained = load_or_train_model(
         corpus_df=corpus_df,
@@ -43,9 +40,22 @@ def main():
         corpus_path=args.corpus,
         config_path=args.config,
         force_retrain=args.force_retrain,
+        tune=args.tune,
     )
+
+    if artifact.get("best_params"):
+        print(f"[+] Tuned Best CV Macro F1 : {artifact['best_cv_score']:.4f}")
+        print(f"[+] Tuned Best Params      : {artifact['best_params']}")
+
     status_msg = "trained and saved" if retrained else "loaded from cache"
     print(f"[+] Model {status_msg} -> {args.model}")
+
+    if args.evaluate:
+        metrics = evaluate_model(corpus_df, params=artifact.get("best_params"))
+        print(f"\n=== Stratified {metrics['n_splits']}-Fold Cross-Validation ===")
+        print(f"Macro F1    : {metrics['macro_f1']:.4f}")
+        print(f"Weighted F1 : {metrics['weighted_f1']:.4f}\n")
+        print(metrics["report"])
 
     if args.train_only:
         return
